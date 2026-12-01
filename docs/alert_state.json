@@ -1,17 +1,15 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "alerted": {
-    "ASII": [],
-    "PGAS": [],
-    "PWON": [],
-    "SMGR": [
-      "buy_zone"
-    ],
-    "UNVR": [],
     "ACES": [],
-    "BBNI": [],
     "INDF": [],
+    "KLBF": [],
+    "MAPA": [],
+    "PGAS": [],
+    "ASII": [],
+    "BBNI": [],
+    "BBRI": [],
     "INTP": [],
-    "KLBF": []
+    "SIDO": []
   }
 }
