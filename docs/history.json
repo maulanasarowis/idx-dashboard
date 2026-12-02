@@ -1,86 +1,6 @@
 {
   "records": [
     {
-      "ticker": "AKRA",
-      "date": "2026-09-08",
-      "confidence": 100,
-      "buy_price": 1510.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "BBTN",
-      "date": "2026-09-08",
-      "confidence": 100,
-      "buy_price": 1240.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "ELSA",
-      "date": "2026-09-08",
-      "confidence": 100,
-      "buy_price": 735.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "ESSA",
-      "date": "2026-09-08",
-      "confidence": 100,
-      "buy_price": 695.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "INDF",
-      "date": "2026-09-08",
-      "confidence": 100,
-      "buy_price": 7400.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "JPFA",
-      "date": "2026-09-08",
-      "confidence": 100,
-      "buy_price": 2370.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "PGAS",
-      "date": "2026-09-08",
-      "confidence": 100,
-      "buy_price": 1530.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "PTRO",
-      "date": "2026-09-08",
-      "confidence": 100,
-      "buy_price": 5525.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "PWON",
-      "date": "2026-09-08",
-      "confidence": 100,
-      "buy_price": 280.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "SMRA",
-      "date": "2026-09-08",
-      "confidence": 100,
-      "buy_price": 338.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
       "ticker": "BBCA",
       "date": "2026-09-09",
       "confidence": 100,
@@ -4797,6 +4717,86 @@
       "date": "2026-11-30",
       "confidence": 95,
       "buy_price": 820.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "ACES",
+      "date": "2026-12-01",
+      "confidence": 100,
+      "buy_price": 360.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "INDF",
+      "date": "2026-12-01",
+      "confidence": 100,
+      "buy_price": 7300.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "KLBF",
+      "date": "2026-12-01",
+      "confidence": 100,
+      "buy_price": 795.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "MAPA",
+      "date": "2026-12-01",
+      "confidence": 100,
+      "buy_price": 640.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "PGAS",
+      "date": "2026-12-01",
+      "confidence": 100,
+      "buy_price": 1590.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "ASII",
+      "date": "2026-12-01",
+      "confidence": 95,
+      "buy_price": 5900.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "BBNI",
+      "date": "2026-12-01",
+      "confidence": 95,
+      "buy_price": 3690.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "BBRI",
+      "date": "2026-12-01",
+      "confidence": 95,
+      "buy_price": 3120.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "INTP",
+      "date": "2026-12-01",
+      "confidence": 95,
+      "buy_price": 6300.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "SIDO",
+      "date": "2026-12-01",
+      "confidence": 95,
+      "buy_price": 342.0,
       "outcome": "Open",
       "exit_price": null
     }
