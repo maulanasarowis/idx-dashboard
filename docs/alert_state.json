@@ -3,7 +3,9 @@
   "alerted": {
     "ASII": [],
     "BBRI": [],
-    "BBTN": [],
+    "BBTN": [
+      "buy_zone"
+    ],
     "KLBF": [],
     "MAPA": [
       "buy_zone"
