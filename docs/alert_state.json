@@ -1,19 +1,21 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "alerted": {
-    "ACES": [],
-    "BBNI": [],
-    "BBRI": [],
-    "BMRI": [],
+    "BBNI": [
+      "buy_zone"
+    ],
+    "BBRI": [
+      "buy_zone"
+    ],
+    "BMRI": [
+      "buy_zone"
+    ],
     "INDF": [],
-    "KLBF": [
-      "buy_zone"
-    ],
-    "MAPA": [
-      "buy_zone"
-    ],
     "PGAS": [],
-    "ICBP": [],
-    "UNVR": []
+    "UNVR": [],
+    "ADRO": [],
+    "ACES": [],
+    "ASII": [],
+    "INTP": []
   }
 }
