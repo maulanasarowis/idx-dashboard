@@ -1,21 +1,17 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "alerted": {
-    "BBNI": [
-      "buy_zone"
-    ],
-    "BBRI": [
-      "buy_zone"
-    ],
-    "BMRI": [
-      "buy_zone"
-    ],
+    "ADRO": [],
+    "BBCA": [],
     "INDF": [],
     "PGAS": [],
+    "UNTR": [],
     "UNVR": [],
-    "ADRO": [],
-    "ACES": [],
+    "GGRM": [],
+    "PWON": [],
     "ASII": [],
-    "INTP": []
+    "SMGR": [
+      "buy_zone"
+    ]
   }
 }
