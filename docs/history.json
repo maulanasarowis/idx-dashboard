@@ -1,86 +1,6 @@
 {
   "records": [
     {
-      "ticker": "ANTM",
-      "date": "2026-09-14",
-      "confidence": 100,
-      "buy_price": 3160.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "CUAN",
-      "date": "2026-09-14",
-      "confidence": 100,
-      "buy_price": 895.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "SMGR",
-      "date": "2026-09-14",
-      "confidence": 100,
-      "buy_price": 1640.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "AADI",
-      "date": "2026-09-14",
-      "confidence": 95,
-      "buy_price": 12075.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "AKRA",
-      "date": "2026-09-14",
-      "confidence": 95,
-      "buy_price": 1520.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "ERAA",
-      "date": "2026-09-14",
-      "confidence": 95,
-      "buy_price": 580.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "PTBA",
-      "date": "2026-09-14",
-      "confidence": 95,
-      "buy_price": 3040.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "AMMN",
-      "date": "2026-09-14",
-      "confidence": 90,
-      "buy_price": 4880.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "BUMI",
-      "date": "2026-09-14",
-      "confidence": 90,
-      "buy_price": 202.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "ITMG",
-      "date": "2026-09-14",
-      "confidence": 90,
-      "buy_price": 26175.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
       "ticker": "AKRA",
       "date": "2026-09-15",
       "confidence": 100,
@@ -4797,6 +4717,86 @@
       "date": "2026-12-07",
       "confidence": 90,
       "buy_price": 6225.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "ADRO",
+      "date": "2026-12-08",
+      "confidence": 100,
+      "buy_price": 2590.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "BBCA",
+      "date": "2026-12-08",
+      "confidence": 100,
+      "buy_price": 6050.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "INDF",
+      "date": "2026-12-08",
+      "confidence": 100,
+      "buy_price": 7450.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "PGAS",
+      "date": "2026-12-08",
+      "confidence": 100,
+      "buy_price": 1625.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "UNTR",
+      "date": "2026-12-08",
+      "confidence": 100,
+      "buy_price": 25000.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "UNVR",
+      "date": "2026-12-08",
+      "confidence": 100,
+      "buy_price": 1610.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "GGRM",
+      "date": "2026-12-08",
+      "confidence": 95,
+      "buy_price": 18000.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "PWON",
+      "date": "2026-12-08",
+      "confidence": 95,
+      "buy_price": 308.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "ASII",
+      "date": "2026-12-08",
+      "confidence": 90,
+      "buy_price": 5675.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "SMGR",
+      "date": "2026-12-08",
+      "confidence": 90,
+      "buy_price": 1585.0,
       "outcome": "Open",
       "exit_price": null
     }
