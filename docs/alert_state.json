@@ -1,16 +1,20 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "alerted": {
-    "ADRO": [],
-    "BBCA": [],
+    "CMRY": [],
     "INDF": [],
     "PGAS": [],
-    "UNTR": [],
-    "UNVR": [],
+    "SIDO": [],
     "GGRM": [],
-    "PWON": [],
-    "ASII": [],
-    "SMGR": [
+    "BBCA": [],
+    "UNTR": [],
+    "CPIN": [
+      "buy_zone"
+    ],
+    "ERAA": [
+      "buy_zone"
+    ],
+    "HRUM": [
       "buy_zone"
     ]
   }
