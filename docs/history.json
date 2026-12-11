@@ -1,86 +1,6 @@
 {
   "records": [
     {
-      "ticker": "ACES",
-      "date": "2026-09-16",
-      "confidence": 100,
-      "buy_price": 358.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "AKRA",
-      "date": "2026-09-16",
-      "confidence": 100,
-      "buy_price": 1485.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "ANTM",
-      "date": "2026-09-16",
-      "confidence": 100,
-      "buy_price": 3280.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "BMRI",
-      "date": "2026-09-16",
-      "confidence": 100,
-      "buy_price": 4310.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "PGAS",
-      "date": "2026-09-16",
-      "confidence": 100,
-      "buy_price": 1535.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "TLKM",
-      "date": "2026-09-16",
-      "confidence": 100,
-      "buy_price": 2670.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "AADI",
-      "date": "2026-09-16",
-      "confidence": 95,
-      "buy_price": 12400.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "ENRG",
-      "date": "2026-09-16",
-      "confidence": 95,
-      "buy_price": 1410.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "ERAA",
-      "date": "2026-09-16",
-      "confidence": 95,
-      "buy_price": 590.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "PTBA",
-      "date": "2026-09-16",
-      "confidence": 95,
-      "buy_price": 3030.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
       "ticker": "AKRA",
       "date": "2026-09-17",
       "confidence": 100,
@@ -4797,6 +4717,86 @@
       "date": "2026-12-09",
       "confidence": 80,
       "buy_price": 660.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "MAPA",
+      "date": "2026-12-10",
+      "confidence": 100,
+      "buy_price": 620.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "PGAS",
+      "date": "2026-12-10",
+      "confidence": 100,
+      "buy_price": 1605.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "SIDO",
+      "date": "2026-12-10",
+      "confidence": 100,
+      "buy_price": 348.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "CMRY",
+      "date": "2026-12-10",
+      "confidence": 95,
+      "buy_price": 4390.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "GGRM",
+      "date": "2026-12-10",
+      "confidence": 95,
+      "buy_price": 17575.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "ASII",
+      "date": "2026-12-10",
+      "confidence": 90,
+      "buy_price": 5675.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "INDF",
+      "date": "2026-12-10",
+      "confidence": 90,
+      "buy_price": 7600.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "UNVR",
+      "date": "2026-12-10",
+      "confidence": 90,
+      "buy_price": 1605.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "BBCA",
+      "date": "2026-12-10",
+      "confidence": 85,
+      "buy_price": 6025.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "UNTR",
+      "date": "2026-12-10",
+      "confidence": 85,
+      "buy_price": 25575.0,
       "outcome": "Open",
       "exit_price": null
     }
