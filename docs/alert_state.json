@@ -1,4 +1,29 @@
 {
   "date": "2026-12-11",
-  "alerted": {}
+  "alerted": {
+    "ACES": [
+      "buy_zone"
+    ],
+    "GGRM": [],
+    "KLBF": [
+      "buy_zone"
+    ],
+    "SIDO": [
+      "buy_zone"
+    ],
+    "CMRY": [
+      "buy_zone"
+    ],
+    "MAPA": [],
+    "PGAS": [
+      "buy_zone"
+    ],
+    "UNTR": [],
+    "ADMR": [
+      "buy_zone"
+    ],
+    "BBCA": [
+      "buy_zone"
+    ]
+  }
 }
