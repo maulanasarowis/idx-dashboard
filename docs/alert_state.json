@@ -1,19 +1,4 @@
 {
-  "date": "2026-12-10",
-  "alerted": {
-    "MAPA": [
-      "buy_zone"
-    ],
-    "PGAS": [],
-    "SIDO": [],
-    "CMRY": [],
-    "GGRM": [],
-    "ASII": [],
-    "INDF": [],
-    "UNVR": [
-      "buy_zone"
-    ],
-    "BBCA": [],
-    "UNTR": []
-  }
+  "date": "2026-12-11",
+  "alerted": {}
 }
