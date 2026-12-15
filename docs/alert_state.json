@@ -22,6 +22,20 @@
     "BRMS": [],
     "JPFA": [
       "buy_zone"
+    ],
+    "ARTO": [],
+    "CPIN": [
+      "buy_zone"
+    ],
+    "CUAN": [
+      "buy_zone"
+    ],
+    "ENRG": [],
+    "HEAL": [],
+    "KIJA": [],
+    "MDKA": [],
+    "PTRO": [
+      "buy_zone"
     ]
   }
 }
