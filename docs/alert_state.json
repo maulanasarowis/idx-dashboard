@@ -1,8 +1,10 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "alerted": {
     "ACES": [],
-    "GGRM": [],
+    "GGRM": [
+      "buy_zone"
+    ],
     "SIDO": [
       "buy_zone"
     ],
@@ -17,9 +19,7 @@
       "buy_zone"
     ],
     "UNTR": [],
-    "BRMS": [
-      "buy_zone"
-    ],
+    "BRMS": [],
     "JPFA": [
       "buy_zone"
     ]
