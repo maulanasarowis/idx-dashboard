@@ -8,12 +8,26 @@
       "buy_zone"
     ],
     "ENRG": [],
-    "HEAL": [],
+    "HEAL": [
+      "buy_zone"
+    ],
     "JPFA": [],
-    "KIJA": [],
-    "MDKA": [],
+    "KIJA": [
+      "buy_zone"
+    ],
+    "MDKA": [
+      "buy_zone"
+    ],
     "PTRO": [
       "buy_zone"
-    ]
+    ],
+    "ACES": [],
+    "ITMG": [
+      "buy_zone"
+    ],
+    "UNTR": [],
+    "MBMA": [],
+    "CMRY": [],
+    "JSMR": []
   }
 }
