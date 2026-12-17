@@ -1,86 +1,6 @@
 {
   "records": [
     {
-      "ticker": "MEDC",
-      "date": "2026-09-22",
-      "confidence": 98,
-      "buy_price": 1495.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "AKRA",
-      "date": "2026-09-22",
-      "confidence": 90,
-      "buy_price": 1470.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "AMMN",
-      "date": "2026-09-22",
-      "confidence": 90,
-      "buy_price": 4740.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "CPIN",
-      "date": "2026-09-22",
-      "confidence": 90,
-      "buy_price": 3160.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "CUAN",
-      "date": "2026-09-22",
-      "confidence": 90,
-      "buy_price": 930.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "JPFA",
-      "date": "2026-09-22",
-      "confidence": 90,
-      "buy_price": 2300.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "PTRO",
-      "date": "2026-09-22",
-      "confidence": 90,
-      "buy_price": 5350.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "MAPA",
-      "date": "2026-09-22",
-      "confidence": 80,
-      "buy_price": 690.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "ERAA",
-      "date": "2026-09-22",
-      "confidence": 75,
-      "buy_price": 615.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "PTBA",
-      "date": "2026-09-22",
-      "confidence": 75,
-      "buy_price": 3010.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
       "ticker": "PGEO",
       "date": "2026-09-23",
       "confidence": 100,
@@ -4797,6 +4717,86 @@
       "date": "2026-12-15",
       "confidence": 70,
       "buy_price": NaN,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "ACES",
+      "date": "2026-12-16",
+      "confidence": 100,
+      "buy_price": 366.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "ITMG",
+      "date": "2026-12-16",
+      "confidence": 100,
+      "buy_price": 24900.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "UNTR",
+      "date": "2026-12-16",
+      "confidence": 100,
+      "buy_price": 24825.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "MBMA",
+      "date": "2026-12-16",
+      "confidence": 95,
+      "buy_price": 380.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "CMRY",
+      "date": "2026-12-16",
+      "confidence": 90,
+      "buy_price": 4380.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "JSMR",
+      "date": "2026-12-16",
+      "confidence": 85,
+      "buy_price": 2810.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "HEAL",
+      "date": "2026-12-16",
+      "confidence": 80,
+      "buy_price": 458.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "KIJA",
+      "date": "2026-12-16",
+      "confidence": 80,
+      "buy_price": 107.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "PTRO",
+      "date": "2026-12-16",
+      "confidence": 80,
+      "buy_price": 2070.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "MDKA",
+      "date": "2026-12-16",
+      "confidence": 70,
+      "buy_price": 1810.0,
       "outcome": "Open",
       "exit_price": null
     }
