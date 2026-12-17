@@ -1,33 +1,25 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "alerted": {
-    "ARTO": [],
-    "BRMS": [],
-    "CPIN": [],
-    "CUAN": [
+    "ACES": [],
+    "EXCL": [],
+    "ITMG": [
       "buy_zone"
     ],
-    "ENRG": [],
+    "JSMR": [],
+    "UNTR": [],
+    "MBMA": [],
     "HEAL": [
-      "buy_zone"
-    ],
-    "JPFA": [],
-    "KIJA": [
-      "buy_zone"
-    ],
-    "MDKA": [
       "buy_zone"
     ],
     "PTRO": [
       "buy_zone"
     ],
-    "ACES": [],
-    "ITMG": [
+    "SSIA": [
       "buy_zone"
     ],
-    "UNTR": [],
-    "MBMA": [],
-    "CMRY": [],
-    "JSMR": []
+    "CMRY": [
+      "buy_zone"
+    ]
   }
 }
