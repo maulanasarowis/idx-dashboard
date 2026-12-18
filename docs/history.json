@@ -1,86 +1,6 @@
 {
   "records": [
     {
-      "ticker": "PGEO",
-      "date": "2026-09-23",
-      "confidence": 100,
-      "buy_price": 1070.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "AKRA",
-      "date": "2026-09-23",
-      "confidence": 90,
-      "buy_price": 1460.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "AMMN",
-      "date": "2026-09-23",
-      "confidence": 90,
-      "buy_price": 4840.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "CUAN",
-      "date": "2026-09-23",
-      "confidence": 90,
-      "buy_price": 965.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "ERAA",
-      "date": "2026-09-23",
-      "confidence": 90,
-      "buy_price": 605.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "MAPA",
-      "date": "2026-09-23",
-      "confidence": 90,
-      "buy_price": 695.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "MDKA",
-      "date": "2026-09-23",
-      "confidence": 90,
-      "buy_price": 3000.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "PTBA",
-      "date": "2026-09-23",
-      "confidence": 90,
-      "buy_price": 3010.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "PTRO",
-      "date": "2026-09-23",
-      "confidence": 90,
-      "buy_price": 5375.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "ANTM",
-      "date": "2026-09-23",
-      "confidence": 80,
-      "buy_price": 3210.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
       "ticker": "MDKA",
       "date": "2026-09-24",
       "confidence": 100,
@@ -4797,6 +4717,86 @@
       "date": "2026-12-16",
       "confidence": 70,
       "buy_price": 1810.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "ACES",
+      "date": "2026-12-17",
+      "confidence": 100,
+      "buy_price": 368.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "EXCL",
+      "date": "2026-12-17",
+      "confidence": 100,
+      "buy_price": 1810.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "ITMG",
+      "date": "2026-12-17",
+      "confidence": 100,
+      "buy_price": 25000.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "JSMR",
+      "date": "2026-12-17",
+      "confidence": 100,
+      "buy_price": 2750.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "UNTR",
+      "date": "2026-12-17",
+      "confidence": 100,
+      "buy_price": 24700.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "MBMA",
+      "date": "2026-12-17",
+      "confidence": 85,
+      "buy_price": 388.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "HEAL",
+      "date": "2026-12-17",
+      "confidence": 80,
+      "buy_price": 462.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "PTRO",
+      "date": "2026-12-17",
+      "confidence": 80,
+      "buy_price": 2090.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "SSIA",
+      "date": "2026-12-17",
+      "confidence": 80,
+      "buy_price": 1030.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "CMRY",
+      "date": "2026-12-17",
+      "confidence": 75,
+      "buy_price": 4260.0,
       "outcome": "Open",
       "exit_price": null
     }
