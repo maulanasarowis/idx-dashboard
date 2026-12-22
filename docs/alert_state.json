@@ -3,7 +3,9 @@
   "alerted": {
     "ACES": [],
     "AMRT": [],
-    "INCO": [],
+    "INCO": [
+      "buy_zone"
+    ],
     "ITMG": [
       "buy_zone"
     ],
