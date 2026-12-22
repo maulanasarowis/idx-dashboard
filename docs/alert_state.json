@@ -1,27 +1,19 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "alerted": {
     "ACES": [],
-    "EXCL": [
-      "buy_zone"
-    ],
+    "AMRT": [],
+    "INCO": [],
     "ITMG": [
       "buy_zone"
     ],
-    "MBMA": [
-      "buy_zone"
-    ],
-    "TLKM": [],
     "JSMR": [],
+    "PGAS": [],
+    "RATU": [],
     "ADRO": [],
-    "AMRT": [
-      "buy_zone"
-    ],
-    "ASII": [
-      "buy_zone"
-    ],
     "BBCA": [
       "buy_zone"
-    ]
+    ],
+    "TLKM": []
   }
 }
