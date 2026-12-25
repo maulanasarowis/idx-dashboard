@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:09:04.108586+00:00",
+  "generated_at": "2026-12-25T06:03:13.632133+00:00",
   "ihsg": {
     "last": 5189.205078125,
     "change_pct": 0.05,
@@ -7,16 +7,16 @@
   },
   "global_context": {
     "Dow Jones": {
-      "last": 50106.46,
-      "change_pct": 0.65
+      "last": 50539.15,
+      "change_pct": 0.86
     },
     "Nasdaq": {
-      "last": 25028.96,
-      "change_pct": 1.14
+      "last": 25187.15,
+      "change_pct": 0.63
     },
     "Nikkei 225": {
-      "last": 60663.21,
-      "change_pct": 0.78
+      "last": 60239.43,
+      "change_pct": -0.62
     },
     "Hang Seng": {
       "last": 22697.41,
@@ -24,15 +24,15 @@
     },
     "USD/IDR": {
       "last": 18425.0,
-      "change_pct": 0.13
+      "change_pct": -0.13
     },
     "Brent Crude": {
-      "last": 87.55,
-      "change_pct": -3.42
+      "last": 90.8,
+      "change_pct": 0.17
     },
     "Emas (Gold)": {
-      "last": 3663.9,
-      "change_pct": 1.25
+      "last": 3646.7,
+      "change_pct": 0.78
     }
   },
   "top_picks": [
@@ -60,13 +60,13 @@
       "trend_up": true,
       "sentiment": {
         "label": "Positif",
-        "score": 0.33,
+        "score": 0.5,
         "headlines": [
           "Rekomendasi Saham Hari Ini: AMRT, BRMS, JPFA & SSIA - Bareksa.com",
-          "Morgan Stanley Borong Saham Alfamart (AMRT), Rogoh Kocek Rp 206 Miliar - TradingView",
           "IHSG Ditutup Melemah, Simak Rekomendasi Saham AMRT, ELSA, dan INDF Rabu (23/12) - kontan.co.id",
           "Rekomendasi Saham AMRT, ELSA, dan INDF - InaKoran",
-          "IHSG Diproyeksikan Lanjutkan Penguatan hingga 5.520, Cek Analisa Saham AMRT-PTBA - IDX Channel"
+          "Morgan Stanley Borong Saham Alfamart (AMRT), Rogoh Kocek Rp 206 Miliar - TradingView",
+          "Pasar Bersandar di Atas Bahu Saham-Saham Ini - investor.id"
         ]
       },
       "volume_signal": {
@@ -85,7 +85,7 @@
         "ma8": 1042.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:44.727079+00:00"
+      "_generated_at": "2026-12-25T06:01:50.923548+00:00"
     },
     {
       "ticker": "ASII",
@@ -113,11 +113,11 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
-          "IHSG Ditutup Menguat ke 5.191, Saham BMRI, ASII, dan UNTR Jadi Penopang - Bisnis.com - Market",
           "Pasar Mobil Melaju, Tapi Prospek Saham Astra (ASII) Dibayangi Perlambatan 2027 - KONTAN",
+          "IHSG Ditutup Menguat ke 5.191, Saham BMRI, ASII, dan UNTR Jadi Penopang - Bisnis.com - Market",
           "Rekomendasi Saham Tim Analis Bareksa: ASII, ACES & INCO - Bareksa.com",
           "Produsen Mobil China Bayangi Astra, Simak Prospek Saham ASII - IDX Channel",
-          "Tren Masih Lanjutkan Pelemahan, Analis Rekomendasikan Speculative Buy Saham Ini: AMMN, ASII, INCO, IATA - TopBusiness.id"
+          "Pasar bisa Kembali Tancap Gas, Enam Saham Ini Jadi Pilihan Buy: ASII, BBRI, GOTO, EMAS, KIJA, dan CMRY - TopBusiness.id"
         ]
       },
       "volume_signal": {
@@ -136,7 +136,7 @@
         "ma8": 5503.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:47.861099+00:00"
+      "_generated_at": "2026-12-25T06:01:54.151725+00:00"
     },
     {
       "ticker": "BMRI",
@@ -164,11 +164,11 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
-          "Kado Nataru dari Dividen BBRI, BMRI, AMAR, GEMS Hingga NCKL Capai Rp37,4 Triliun - Bisnis Indonesia Premium",
+          "Prahara Saham Bumi Resources (BUMI) - investor.id",
           "IHSG Menguat 2,23% Sepekan, Saham BBRI dan BMRI Jadi Sorotan Jelang Akhir Tahun - kontan.co.id",
-          "Kejar Dividen Akhir 2026: BBRI, BMRI & 4 Saham Cum Date Terakhir - Bareksa.com",
-          "Laba Bank Mandiri (BMRI) Bisa Tembus Rp 60 T, Muncul Hitungan Sahamnya - investor.id",
-          "​7 Saham Cum Dividen Akhir Desember 2026, Yield hingga 11,4%, Cek yang Layak Beli! - kontan.co.id"
+          "Kado Nataru dari Dividen BBRI, BMRI, AMAR, GEMS Hingga NCKL Capai Rp37,4 Triliun - Bisnis Indonesia Premium",
+          "Pasar Bersandar di Atas Bahu Saham-Saham Ini - investor.id",
+          "Laba Bank Mandiri (BMRI) Bisa Tembus Rp 60 T, Muncul Hitungan Sahamnya - investor.id"
         ]
       },
       "volume_signal": {
@@ -187,7 +187,7 @@
         "ma8": 3890.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:54.199124+00:00"
+      "_generated_at": "2026-12-25T06:02:00.314934+00:00"
     },
     {
       "ticker": "JSMR",
@@ -219,7 +219,7 @@
           "Saham Jasa Marga (JSMR) Disebut Murah, Target Harga Menuju Level Ini - InvestorTrust",
           "IHSG Susuri Zona Merah, Bungkus Saham BIRD, JSMR, dan ISAT - Emitennews.com",
           "Peluang Cuan Senin, 14 Desember 2026 dari Saham JSMR, UNTR, dan MBMA - investor.id",
-          "Jasa Marga (JSMR) Berencana Buyback Saham, Begini Prospeknya - kontan.co.id"
+          "Saham WIKA dan JSMR Berpotensi Terangkat Usai Beban KCIC Dialihkan kepada Kemenkeu - kontan.co.id"
         ]
       },
       "volume_signal": {
@@ -238,58 +238,7 @@
         "ma8": 2709.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:30.280285+00:00"
-    },
-    {
-      "ticker": "SIDO",
-      "last_price": 340.0,
-      "rsi": 52.2,
-      "macd_hist": -0.82,
-      "ma20": 337.0,
-      "ma50": 331.0,
-      "support": 326.0,
-      "resistance": 350.0,
-      "buy_area": [
-        324.0,
-        340.0
-      ],
-      "tp": [
-        366.0,
-        382.0,
-        408.0
-      ],
-      "stop_loss": 323.0,
-      "rrr": 1.53,
-      "confidence": 100,
-      "trend_up": true,
-      "sentiment": {
-        "label": "Positif",
-        "score": 1.0,
-        "headlines": [
-          "Begini Rekomendasi Saham Beli TLKM, SIDO, ASLC dan WIRG untuk Hari Ini (26/8) - TradingView",
-          "Adu Bugar Prospek Saham SIDO dan OMED - Bisnis Indonesia Premium",
-          "Rekomendasi Saham Tim Analis Bareksa: HMSP, SIDO & UNTR - Bareksa.com",
-          "Dua Generasi Perintis Sido Muncul (SIDO), Dari Saham hingga Racikan Legendaris - investor.id",
-          "SIDO Tebar Dividen Interim Rp300M, Jatah Investor Rp10 per Saham - Emitennews.com"
-        ]
-      },
-      "volume_signal": {
-        "ratio": 1.85,
-        "signal": "Accumulation (volume tinggi + harga naik)",
-        "unusual": true
-      },
-      "liquidity": {
-        "avg_daily_value_idr": 4070978410.0,
-        "is_liquid": true
-      },
-      "weekly_trend": {
-        "available": true,
-        "trend_up": true,
-        "macd_bullish": true,
-        "ma8": 335.0
-      },
-      "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:52.789362+00:00"
+      "_generated_at": "2026-12-25T06:02:37.148671+00:00"
     },
     {
       "ticker": "TLKM",
@@ -321,7 +270,7 @@
           "Rekomendasi Saham Tim Analis Bareksa: ACES, BBRI & TLKM - Bareksa.com",
           "Menguji Pemulihan Saham TLKM: Antara Sentimen SEC, Valuasi Murah, dan Prospek 2027 - TradingView",
           "BNY Utak-atik Kepemilikan Saham Telkom (TLKM) Jelang Akhir 2026 - Bisnis Indonesia Premium",
-          "Menguji Pemulihan Saham TLKM: Antara Sentimen SEC, Valuasi Murah, dan Prospek 2027 - KONTAN"
+          "IHSG Tertekan, Serap Saham TLKM, INDF, dan PACK - Emitennews.com"
         ]
       },
       "volume_signal": {
@@ -340,7 +289,58 @@
         "ma8": 2105.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:58.517690+00:00"
+      "_generated_at": "2026-12-25T06:03:07.174166+00:00"
+    },
+    {
+      "ticker": "SIDO",
+      "last_price": 340.0,
+      "rsi": 52.2,
+      "macd_hist": -0.82,
+      "ma20": 337.0,
+      "ma50": 331.0,
+      "support": 326.0,
+      "resistance": 350.0,
+      "buy_area": [
+        324.0,
+        340.0
+      ],
+      "tp": [
+        366.0,
+        382.0,
+        408.0
+      ],
+      "stop_loss": 323.0,
+      "rrr": 1.53,
+      "confidence": 98,
+      "trend_up": true,
+      "sentiment": {
+        "label": "Netral",
+        "score": 0,
+        "headlines": [
+          "The Fed Guncang IHSG, Pilih Saham HMSP, SIDO, dan INDF - Emitennews.com",
+          "Begini Rekomendasi Saham Beli TLKM, SIDO, ASLC dan WIRG untuk Hari Ini (26/8) - TradingView",
+          "Rekomendasi Saham Tim Analis Bareksa: HMSP, SIDO & UNTR - Bareksa.com",
+          "Adu Bugar Prospek Saham SIDO dan OMED - Bisnis Indonesia Premium",
+          "Dua Generasi Perintis Sido Muncul (SIDO), Dari Saham hingga Racikan Legendaris - investor.id"
+        ]
+      },
+      "volume_signal": {
+        "ratio": 1.85,
+        "signal": "Accumulation (volume tinggi + harga naik)",
+        "unusual": true
+      },
+      "liquidity": {
+        "avg_daily_value_idr": 4070978410.0,
+        "is_liquid": true
+      },
+      "weekly_trend": {
+        "available": true,
+        "trend_up": true,
+        "macd_bullish": true,
+        "ma8": 335.0
+      },
+      "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
+      "_generated_at": "2026-12-25T06:03:01.384931+00:00"
     },
     {
       "ticker": "RATU",
@@ -368,10 +368,10 @@
         "label": "Netral",
         "score": 0,
         "headlines": [
-          "Saham Hapsoro (RATU) dan Prajogo (PTRO) Masuk Daftar Saham Paling Moncer - Bisnis.com - Market",
           "Rekomendasi Saham Tim Analis Bareksa Hari Ini: RATU, ACES & IMPC - Bareksa.com",
           "Siaran Pers - OJK",
           "Investasi Langsung, Direktur Ini Beli 42.900 Saham Mustika Ratu (MRAT) - Emitennews.com",
+          "Saham Hapsoro (RATU) dan Prajogo (PTRO) Masuk Daftar Saham Paling Moncer - Bisnis.com - Market",
           "Potensi Cuan Selasa, 22 Desember 2026 dari Saham RATU, BMRI, dan TPIA - investor.id"
         ]
       },
@@ -391,7 +391,7 @@
         "ma8": 2450.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:50.815237+00:00"
+      "_generated_at": "2026-12-25T06:02:59.080558+00:00"
     },
     {
       "ticker": "ADRO",
@@ -420,10 +420,10 @@
         "score": 1.0,
         "headlines": [
           "Cara Beli Saham ADRO (Alamtri Resources Indonesia) di Ajaib - Ajaib",
-          "Kaleidoskop 2026: 75 Emiten Gelar Buyback Saham, Ada ASII, ADRO hingga Grup Prajogo - Bisnis.com - Market",
           "Cum Date, ADRO Tebar Dividen Interim Rp 223,3 Per Saham Dengan Yield 8,7% - KONTAN",
-          "Deretan Entitas Konglomerat Panen Dividen Alamtri (ADRO) - CNBC Indonesia",
-          "Saham ADRO AADI INDF dan ICBP Tawarkan Valuasi Rendah - Limapagi"
+          "Jadwal Dividen Interim Alamtri (ADRO) US$350 Juta, Catat Tanggalnya - Ajaib",
+          "Para Pemegang Saham ADRO yang Siap Panen Dividen Jumbo 2026 - Bisnis Indonesia Premium",
+          "ADRO Tetapkan Dividen Interim Rp223,5 per Saham, Total Rp6,4 Triliun - Emitennews.com"
         ]
       },
       "volume_signal": {
@@ -442,27 +442,27 @@
         "ma8": 2273.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:41.556179+00:00"
+      "_generated_at": "2026-12-25T06:01:47.525852+00:00"
     },
     {
-      "ticker": "BBCA",
-      "last_price": 5950.0,
-      "rsi": 50.0,
-      "macd_hist": -11.98,
-      "ma20": 5932.0,
-      "ma50": 5537.0,
-      "support": 5600.0,
-      "resistance": 6200.0,
+      "ticker": "CMRY",
+      "last_price": 4320.0,
+      "rsi": 45.2,
+      "macd_hist": -14.11,
+      "ma20": 4306.0,
+      "ma50": 4246.0,
+      "support": 4050.0,
+      "resistance": 4520.0,
       "buy_area": [
-        5572.0,
-        5991.0
+        4030.0,
+        4349.0
       ],
       "tp": [
-        6592.0,
-        7020.0,
-        7662.0
+        4812.0,
+        5140.0,
+        5632.0
       ],
-      "stop_loss": 5522.0,
+      "stop_loss": 3992.0,
       "rrr": 1.5,
       "confidence": 90,
       "trend_up": true,
@@ -470,30 +470,30 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
-          "Saham BBCA Melesat 6,70% ke Rp5.975, Jadi Penggerak Utama Pantulan IHSG - Ajaib",
-          "Arus Dana Terpecah di Saham BBCA dan BREN - investor.id",
-          "Asing Borong Saham BBCA Tiga Pekan Berturut-turut, Analis Prediksi Masih Bullish - TradingView",
-          "Asing Borong Saham BBCA Tiga Pekan Berturut-turut, Analis Prediksi Masih Bullish - KONTAN",
-          "IHSG Positif, Buru Saham BBCA, WIFI, dan EMAS - Emitennews.com"
+          "Kapitalisasi Pasar PT Cisarua Mountain Dairy Tbk – IDX:CMRY - TradingView",
+          "Dihantui Impor dan Rupiah, Simak Prospek Saham CMRY, ULTJ, dan DMND di 2027 - KONTAN",
+          "Rekomendasi Saham Tim Analis Bareksa Hari Ini: CMRY, PNLF & PTRO, IHSG Uji Resistance 6.463 - Bareksa.com",
+          "Rekomendasi Saham Hari Ini: MDKA, BRIS, dan CMRY - Ajaib",
+          "Pasar bisa Kembali Tancap Gas, Enam Saham Ini Jadi Pilihan Buy: ASII, BBRI, GOTO, EMAS, KIJA, dan CMRY - TopBusiness.id"
         ]
       },
       "volume_signal": {
-        "ratio": 0.68,
+        "ratio": 0.53,
         "signal": "Normal",
         "unusual": false
       },
       "liquidity": {
-        "avg_daily_value_idr": 822485917251.0,
+        "avg_daily_value_idr": 11625984100.0,
         "is_liquid": true
       },
       "weekly_trend": {
         "available": true,
         "trend_up": true,
-        "macd_bullish": true,
-        "ma8": 5756.0
+        "macd_bullish": false,
+        "ma8": 4256.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:48.806947+00:00"
+      "_generated_at": "2026-12-25T06:02:07.720106+00:00"
     },
     {
       "ticker": "UNTR",
@@ -519,12 +519,12 @@
       "trend_up": true,
       "sentiment": {
         "label": "Positif",
-        "score": 0.6,
+        "score": 0.67,
         "headlines": [
           "IHSG Menguat Tipis, Simak Rekomendasi Saham CPIN, EXCL, dan UNTR - kontan.co.id",
-          "UNTR fasilitasi pinjaman US$25 juta untuk belanja modal anak usaha - IDNFinancials",
-          "IHSG Ditutup Menguat ke 5.191, Saham BMRI, ASII, dan UNTR Jadi Penopang - Bisnis.com - Market",
+          "Indeks Bisnis-27 Ditutup Menguat, Saham UNTR dan AMRT Kompak Melonjak - Bisnis.com - Market",
           "Rekomendasi Saham Tim Analis Bareksa: HMSP, SIDO & UNTR - Bareksa.com",
+          "UNTR fasilitasi pinjaman US$25 juta untuk belanja modal anak usaha - IDNFinancials",
           "United Tractors (UNTR) Bagi Dividen Rp1,47 Triliun, Ini Jadwalnya - Ajaib"
         ]
       },
@@ -544,7 +544,7 @@
         "ma8": 24394.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:09:01.763835+00:00"
+      "_generated_at": "2026-12-25T06:03:10.771883+00:00"
     }
   ],
   "all_results": [
@@ -572,13 +572,13 @@
       "trend_up": true,
       "sentiment": {
         "label": "Positif",
-        "score": 0.33,
+        "score": 0.5,
         "headlines": [
           "Rekomendasi Saham Hari Ini: AMRT, BRMS, JPFA & SSIA - Bareksa.com",
-          "Morgan Stanley Borong Saham Alfamart (AMRT), Rogoh Kocek Rp 206 Miliar - TradingView",
           "IHSG Ditutup Melemah, Simak Rekomendasi Saham AMRT, ELSA, dan INDF Rabu (23/12) - kontan.co.id",
           "Rekomendasi Saham AMRT, ELSA, dan INDF - InaKoran",
-          "IHSG Diproyeksikan Lanjutkan Penguatan hingga 5.520, Cek Analisa Saham AMRT-PTBA - IDX Channel"
+          "Morgan Stanley Borong Saham Alfamart (AMRT), Rogoh Kocek Rp 206 Miliar - TradingView",
+          "Pasar Bersandar di Atas Bahu Saham-Saham Ini - investor.id"
         ]
       },
       "volume_signal": {
@@ -597,7 +597,7 @@
         "ma8": 1042.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:44.727079+00:00"
+      "_generated_at": "2026-12-25T06:01:50.923548+00:00"
     },
     {
       "ticker": "ASII",
@@ -625,11 +625,11 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
-          "IHSG Ditutup Menguat ke 5.191, Saham BMRI, ASII, dan UNTR Jadi Penopang - Bisnis.com - Market",
           "Pasar Mobil Melaju, Tapi Prospek Saham Astra (ASII) Dibayangi Perlambatan 2027 - KONTAN",
+          "IHSG Ditutup Menguat ke 5.191, Saham BMRI, ASII, dan UNTR Jadi Penopang - Bisnis.com - Market",
           "Rekomendasi Saham Tim Analis Bareksa: ASII, ACES & INCO - Bareksa.com",
           "Produsen Mobil China Bayangi Astra, Simak Prospek Saham ASII - IDX Channel",
-          "Tren Masih Lanjutkan Pelemahan, Analis Rekomendasikan Speculative Buy Saham Ini: AMMN, ASII, INCO, IATA - TopBusiness.id"
+          "Pasar bisa Kembali Tancap Gas, Enam Saham Ini Jadi Pilihan Buy: ASII, BBRI, GOTO, EMAS, KIJA, dan CMRY - TopBusiness.id"
         ]
       },
       "volume_signal": {
@@ -648,7 +648,7 @@
         "ma8": 5503.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:47.861099+00:00"
+      "_generated_at": "2026-12-25T06:01:54.151725+00:00"
     },
     {
       "ticker": "BMRI",
@@ -676,11 +676,11 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
-          "Kado Nataru dari Dividen BBRI, BMRI, AMAR, GEMS Hingga NCKL Capai Rp37,4 Triliun - Bisnis Indonesia Premium",
+          "Prahara Saham Bumi Resources (BUMI) - investor.id",
           "IHSG Menguat 2,23% Sepekan, Saham BBRI dan BMRI Jadi Sorotan Jelang Akhir Tahun - kontan.co.id",
-          "Kejar Dividen Akhir 2026: BBRI, BMRI & 4 Saham Cum Date Terakhir - Bareksa.com",
-          "Laba Bank Mandiri (BMRI) Bisa Tembus Rp 60 T, Muncul Hitungan Sahamnya - investor.id",
-          "​7 Saham Cum Dividen Akhir Desember 2026, Yield hingga 11,4%, Cek yang Layak Beli! - kontan.co.id"
+          "Kado Nataru dari Dividen BBRI, BMRI, AMAR, GEMS Hingga NCKL Capai Rp37,4 Triliun - Bisnis Indonesia Premium",
+          "Pasar Bersandar di Atas Bahu Saham-Saham Ini - investor.id",
+          "Laba Bank Mandiri (BMRI) Bisa Tembus Rp 60 T, Muncul Hitungan Sahamnya - investor.id"
         ]
       },
       "volume_signal": {
@@ -699,7 +699,7 @@
         "ma8": 3890.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:54.199124+00:00"
+      "_generated_at": "2026-12-25T06:02:00.314934+00:00"
     },
     {
       "ticker": "JSMR",
@@ -731,7 +731,7 @@
           "Saham Jasa Marga (JSMR) Disebut Murah, Target Harga Menuju Level Ini - InvestorTrust",
           "IHSG Susuri Zona Merah, Bungkus Saham BIRD, JSMR, dan ISAT - Emitennews.com",
           "Peluang Cuan Senin, 14 Desember 2026 dari Saham JSMR, UNTR, dan MBMA - investor.id",
-          "Jasa Marga (JSMR) Berencana Buyback Saham, Begini Prospeknya - kontan.co.id"
+          "Saham WIKA dan JSMR Berpotensi Terangkat Usai Beban KCIC Dialihkan kepada Kemenkeu - kontan.co.id"
         ]
       },
       "volume_signal": {
@@ -750,58 +750,7 @@
         "ma8": 2709.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:30.280285+00:00"
-    },
-    {
-      "ticker": "SIDO",
-      "last_price": 340.0,
-      "rsi": 52.2,
-      "macd_hist": -0.82,
-      "ma20": 337.0,
-      "ma50": 331.0,
-      "support": 326.0,
-      "resistance": 350.0,
-      "buy_area": [
-        324.0,
-        340.0
-      ],
-      "tp": [
-        366.0,
-        382.0,
-        408.0
-      ],
-      "stop_loss": 323.0,
-      "rrr": 1.53,
-      "confidence": 100,
-      "trend_up": true,
-      "sentiment": {
-        "label": "Positif",
-        "score": 1.0,
-        "headlines": [
-          "Begini Rekomendasi Saham Beli TLKM, SIDO, ASLC dan WIRG untuk Hari Ini (26/8) - TradingView",
-          "Adu Bugar Prospek Saham SIDO dan OMED - Bisnis Indonesia Premium",
-          "Rekomendasi Saham Tim Analis Bareksa: HMSP, SIDO & UNTR - Bareksa.com",
-          "Dua Generasi Perintis Sido Muncul (SIDO), Dari Saham hingga Racikan Legendaris - investor.id",
-          "SIDO Tebar Dividen Interim Rp300M, Jatah Investor Rp10 per Saham - Emitennews.com"
-        ]
-      },
-      "volume_signal": {
-        "ratio": 1.85,
-        "signal": "Accumulation (volume tinggi + harga naik)",
-        "unusual": true
-      },
-      "liquidity": {
-        "avg_daily_value_idr": 4070978410.0,
-        "is_liquid": true
-      },
-      "weekly_trend": {
-        "available": true,
-        "trend_up": true,
-        "macd_bullish": true,
-        "ma8": 335.0
-      },
-      "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:52.789362+00:00"
+      "_generated_at": "2026-12-25T06:02:37.148671+00:00"
     },
     {
       "ticker": "TLKM",
@@ -833,7 +782,7 @@
           "Rekomendasi Saham Tim Analis Bareksa: ACES, BBRI & TLKM - Bareksa.com",
           "Menguji Pemulihan Saham TLKM: Antara Sentimen SEC, Valuasi Murah, dan Prospek 2027 - TradingView",
           "BNY Utak-atik Kepemilikan Saham Telkom (TLKM) Jelang Akhir 2026 - Bisnis Indonesia Premium",
-          "Menguji Pemulihan Saham TLKM: Antara Sentimen SEC, Valuasi Murah, dan Prospek 2027 - KONTAN"
+          "IHSG Tertekan, Serap Saham TLKM, INDF, dan PACK - Emitennews.com"
         ]
       },
       "volume_signal": {
@@ -852,7 +801,58 @@
         "ma8": 2105.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:58.517690+00:00"
+      "_generated_at": "2026-12-25T06:03:07.174166+00:00"
+    },
+    {
+      "ticker": "SIDO",
+      "last_price": 340.0,
+      "rsi": 52.2,
+      "macd_hist": -0.82,
+      "ma20": 337.0,
+      "ma50": 331.0,
+      "support": 326.0,
+      "resistance": 350.0,
+      "buy_area": [
+        324.0,
+        340.0
+      ],
+      "tp": [
+        366.0,
+        382.0,
+        408.0
+      ],
+      "stop_loss": 323.0,
+      "rrr": 1.53,
+      "confidence": 98,
+      "trend_up": true,
+      "sentiment": {
+        "label": "Netral",
+        "score": 0,
+        "headlines": [
+          "The Fed Guncang IHSG, Pilih Saham HMSP, SIDO, dan INDF - Emitennews.com",
+          "Begini Rekomendasi Saham Beli TLKM, SIDO, ASLC dan WIRG untuk Hari Ini (26/8) - TradingView",
+          "Rekomendasi Saham Tim Analis Bareksa: HMSP, SIDO & UNTR - Bareksa.com",
+          "Adu Bugar Prospek Saham SIDO dan OMED - Bisnis Indonesia Premium",
+          "Dua Generasi Perintis Sido Muncul (SIDO), Dari Saham hingga Racikan Legendaris - investor.id"
+        ]
+      },
+      "volume_signal": {
+        "ratio": 1.85,
+        "signal": "Accumulation (volume tinggi + harga naik)",
+        "unusual": true
+      },
+      "liquidity": {
+        "avg_daily_value_idr": 4070978410.0,
+        "is_liquid": true
+      },
+      "weekly_trend": {
+        "available": true,
+        "trend_up": true,
+        "macd_bullish": true,
+        "ma8": 335.0
+      },
+      "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
+      "_generated_at": "2026-12-25T06:03:01.384931+00:00"
     },
     {
       "ticker": "RATU",
@@ -880,10 +880,10 @@
         "label": "Netral",
         "score": 0,
         "headlines": [
-          "Saham Hapsoro (RATU) dan Prajogo (PTRO) Masuk Daftar Saham Paling Moncer - Bisnis.com - Market",
           "Rekomendasi Saham Tim Analis Bareksa Hari Ini: RATU, ACES & IMPC - Bareksa.com",
           "Siaran Pers - OJK",
           "Investasi Langsung, Direktur Ini Beli 42.900 Saham Mustika Ratu (MRAT) - Emitennews.com",
+          "Saham Hapsoro (RATU) dan Prajogo (PTRO) Masuk Daftar Saham Paling Moncer - Bisnis.com - Market",
           "Potensi Cuan Selasa, 22 Desember 2026 dari Saham RATU, BMRI, dan TPIA - investor.id"
         ]
       },
@@ -903,7 +903,7 @@
         "ma8": 2450.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:50.815237+00:00"
+      "_generated_at": "2026-12-25T06:02:59.080558+00:00"
     },
     {
       "ticker": "ADRO",
@@ -932,10 +932,10 @@
         "score": 1.0,
         "headlines": [
           "Cara Beli Saham ADRO (Alamtri Resources Indonesia) di Ajaib - Ajaib",
-          "Kaleidoskop 2026: 75 Emiten Gelar Buyback Saham, Ada ASII, ADRO hingga Grup Prajogo - Bisnis.com - Market",
           "Cum Date, ADRO Tebar Dividen Interim Rp 223,3 Per Saham Dengan Yield 8,7% - KONTAN",
-          "Deretan Entitas Konglomerat Panen Dividen Alamtri (ADRO) - CNBC Indonesia",
-          "Saham ADRO AADI INDF dan ICBP Tawarkan Valuasi Rendah - Limapagi"
+          "Jadwal Dividen Interim Alamtri (ADRO) US$350 Juta, Catat Tanggalnya - Ajaib",
+          "Para Pemegang Saham ADRO yang Siap Panen Dividen Jumbo 2026 - Bisnis Indonesia Premium",
+          "ADRO Tetapkan Dividen Interim Rp223,5 per Saham, Total Rp6,4 Triliun - Emitennews.com"
         ]
       },
       "volume_signal": {
@@ -954,27 +954,27 @@
         "ma8": 2273.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:41.556179+00:00"
+      "_generated_at": "2026-12-25T06:01:47.525852+00:00"
     },
     {
-      "ticker": "BBCA",
-      "last_price": 5950.0,
-      "rsi": 50.0,
-      "macd_hist": -11.98,
-      "ma20": 5932.0,
-      "ma50": 5537.0,
-      "support": 5600.0,
-      "resistance": 6200.0,
+      "ticker": "CMRY",
+      "last_price": 4320.0,
+      "rsi": 45.2,
+      "macd_hist": -14.11,
+      "ma20": 4306.0,
+      "ma50": 4246.0,
+      "support": 4050.0,
+      "resistance": 4520.0,
       "buy_area": [
-        5572.0,
-        5991.0
+        4030.0,
+        4349.0
       ],
       "tp": [
-        6592.0,
-        7020.0,
-        7662.0
+        4812.0,
+        5140.0,
+        5632.0
       ],
-      "stop_loss": 5522.0,
+      "stop_loss": 3992.0,
       "rrr": 1.5,
       "confidence": 90,
       "trend_up": true,
@@ -982,30 +982,30 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
-          "Saham BBCA Melesat 6,70% ke Rp5.975, Jadi Penggerak Utama Pantulan IHSG - Ajaib",
-          "Arus Dana Terpecah di Saham BBCA dan BREN - investor.id",
-          "Asing Borong Saham BBCA Tiga Pekan Berturut-turut, Analis Prediksi Masih Bullish - TradingView",
-          "Asing Borong Saham BBCA Tiga Pekan Berturut-turut, Analis Prediksi Masih Bullish - KONTAN",
-          "IHSG Positif, Buru Saham BBCA, WIFI, dan EMAS - Emitennews.com"
+          "Kapitalisasi Pasar PT Cisarua Mountain Dairy Tbk – IDX:CMRY - TradingView",
+          "Dihantui Impor dan Rupiah, Simak Prospek Saham CMRY, ULTJ, dan DMND di 2027 - KONTAN",
+          "Rekomendasi Saham Tim Analis Bareksa Hari Ini: CMRY, PNLF & PTRO, IHSG Uji Resistance 6.463 - Bareksa.com",
+          "Rekomendasi Saham Hari Ini: MDKA, BRIS, dan CMRY - Ajaib",
+          "Pasar bisa Kembali Tancap Gas, Enam Saham Ini Jadi Pilihan Buy: ASII, BBRI, GOTO, EMAS, KIJA, dan CMRY - TopBusiness.id"
         ]
       },
       "volume_signal": {
-        "ratio": 0.68,
+        "ratio": 0.53,
         "signal": "Normal",
         "unusual": false
       },
       "liquidity": {
-        "avg_daily_value_idr": 822485917251.0,
+        "avg_daily_value_idr": 11625984100.0,
         "is_liquid": true
       },
       "weekly_trend": {
         "available": true,
         "trend_up": true,
-        "macd_bullish": true,
-        "ma8": 5756.0
+        "macd_bullish": false,
+        "ma8": 4256.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:48.806947+00:00"
+      "_generated_at": "2026-12-25T06:02:07.720106+00:00"
     },
     {
       "ticker": "UNTR",
@@ -1031,12 +1031,12 @@
       "trend_up": true,
       "sentiment": {
         "label": "Positif",
-        "score": 0.6,
+        "score": 0.67,
         "headlines": [
           "IHSG Menguat Tipis, Simak Rekomendasi Saham CPIN, EXCL, dan UNTR - kontan.co.id",
-          "UNTR fasilitasi pinjaman US$25 juta untuk belanja modal anak usaha - IDNFinancials",
-          "IHSG Ditutup Menguat ke 5.191, Saham BMRI, ASII, dan UNTR Jadi Penopang - Bisnis.com - Market",
+          "Indeks Bisnis-27 Ditutup Menguat, Saham UNTR dan AMRT Kompak Melonjak - Bisnis.com - Market",
           "Rekomendasi Saham Tim Analis Bareksa: HMSP, SIDO & UNTR - Bareksa.com",
+          "UNTR fasilitasi pinjaman US$25 juta untuk belanja modal anak usaha - IDNFinancials",
           "United Tractors (UNTR) Bagi Dividen Rp1,47 Triliun, Ini Jadwalnya - Ajaib"
         ]
       },
@@ -1056,7 +1056,7 @@
         "ma8": 24394.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:09:01.763835+00:00"
+      "_generated_at": "2026-12-25T06:03:10.771883+00:00"
     },
     {
       "ticker": "ACES",
@@ -1107,58 +1107,52 @@
         "ma8": 358.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:39.583358+00:00"
+      "_generated_at": "2026-12-25T06:01:45.283286+00:00"
     },
     {
-      "ticker": "CMRY",
-      "last_price": 4320.0,
-      "rsi": 45.2,
-      "macd_hist": -14.11,
-      "ma20": 4306.0,
-      "ma50": 4246.0,
-      "support": 4050.0,
-      "resistance": 4520.0,
+      "ticker": "BBCA",
+      "last_price": 5950.0,
+      "rsi": 50.0,
+      "macd_hist": -11.98,
+      "ma20": 5932.0,
+      "ma50": 5537.0,
+      "support": 5600.0,
+      "resistance": 6200.0,
       "buy_area": [
-        4030.0,
-        4349.0
+        5572.0,
+        5991.0
       ],
       "tp": [
-        4812.0,
-        5140.0,
-        5632.0
+        6592.0,
+        7020.0,
+        7662.0
       ],
-      "stop_loss": 3992.0,
+      "stop_loss": 5522.0,
       "rrr": 1.5,
       "confidence": 80,
       "trend_up": true,
       "sentiment": {
         "label": "Netral",
         "score": 0,
-        "headlines": [
-          "Dihantui Impor dan Rupiah, Simak Prospek Saham CMRY, ULTJ, dan DMND di 2027 - KONTAN",
-          "IHSG Rawan Terkoreksi, Saham RAJA, PGEO, HRTA, dan CMRY Layak Dicermati - Fenesia Media Digital",
-          "Rekomendasi Saham Tim Analis Bareksa Hari Ini: CMRY, PNLF & PTRO, IHSG Uji Resistance 6.463 - Bareksa.com",
-          "Pasar bisa Kembali Tancap Gas, Enam Saham Ini Jadi Pilihan Buy: ASII, BBRI, GOTO, EMAS, KIJA, dan CMRY - TopBusiness.id",
-          "Rekomendasi Saham Hari Ini: MDKA, BRIS, dan CMRY - Ajaib"
-        ]
+        "headlines": []
       },
       "volume_signal": {
-        "ratio": 0.53,
+        "ratio": 0.68,
         "signal": "Normal",
         "unusual": false
       },
       "liquidity": {
-        "avg_daily_value_idr": 11625984100.0,
+        "avg_daily_value_idr": 822485917251.0,
         "is_liquid": true
       },
       "weekly_trend": {
         "available": true,
         "trend_up": true,
-        "macd_bullish": false,
-        "ma8": 4256.0
+        "macd_bullish": true,
+        "ma8": 5756.0
       },
       "mtf_alignment": "Selaras (Uptrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:01.851683+00:00"
+      "_generated_at": "2026-12-25T06:01:55.057411+00:00"
     },
     {
       "ticker": "HEAL",
@@ -1186,11 +1180,11 @@
         "label": "Positif",
         "score": 0.33,
         "headlines": [
-          "Saham Hari Ini: BMRI, BRPT, BUKA & HEAL, IHSG Rawan Melemah - Bareksa.com",
           "Hasmoro tambah kepemilikan saham HEAL sebanyak 6,52 juta lembar - IDNFinancials",
+          "Saham Hari Ini: BMRI, BRPT, BUKA & HEAL, IHSG Rawan Melemah - Bareksa.com",
           "Saham Diborong Hasmoro, Cek Profil HEAL, Lini Bisnis, dan Kinerja Terbarunya - KONTAN",
-          "Proyeksi HEAL — Target Harga untuk 2027 - TradingView",
-          "IHSG Naik Hampir 1 Persen, Saham HEAL-IMPC Masuk Top Gainers - Infobanknews"
+          "Bos Hermina Borong 2,5 Juta Saham HEAL, Kepemilikan Naik Jadi 6,56% - Pasardana",
+          "Dirut HEAL Sempat Serok 2,5 Juta Saham di Harga Bawah Pasar - Lotus Andalan Sekuritas"
         ]
       },
       "volume_signal": {
@@ -1209,7 +1203,7 @@
         "ma8": 475.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:16.666957+00:00"
+      "_generated_at": "2026-12-25T06:02:22.935510+00:00"
     },
     {
       "ticker": "TAPG",
@@ -1240,8 +1234,8 @@
           "Bos TAPG George Oetomo Kembali Borong Saham, Total Koleksi Tembus 53,86 Juta Lembar - Pasardana",
           "Rekomendasi Saham Hari Ini: MEDC, ESSA, dan TAPG - Ajaib",
           "Saham TAPG dan STAA Jadi Pilihan Teratas, Ini Peluang Cuan dari Sektor Sawit pada 2027 - InvestorTrust",
-          "Di Tengah Sentimen B50 dan El Niño, Begini Prospek Saham TAPG, DSNG, AALI dan LSIP - TradingView",
-          "Dividen Interim TAPG Rp70/Saham, Yield 3,6 Persen, Cum Date Hari Ini - Lotus Andalan Sekuritas"
+          "Dividen Interim TAPG Rp70/Saham, Yield 3,6 Persen, Cum Date Hari Ini - Lotus Andalan Sekuritas",
+          "Di Tengah Sentimen B50 dan El Niño, Begini Prospek Saham TAPG, DSNG, AALI dan LSIP - TradingView"
         ]
       },
       "volume_signal": {
@@ -1260,7 +1254,7 @@
         "ma8": 1734.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:57.452373+00:00"
+      "_generated_at": "2026-12-25T06:03:05.858794+00:00"
     },
     {
       "ticker": "TOWR",
@@ -1288,10 +1282,10 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
-          "BERITA POPULER: PANI Perkuat Anak Usaha hingga Dividen TOWR Cair - investor.id",
-          "Kapitalisasi Pasar PT Sarana Menara Nusantara Tbk – IDX:TOWR - TradingView",
           "Dividen Interim TOWR 2026: Jadwal Cum Date, Besaran & Dividend Yield - Ajaib",
+          "Kapitalisasi Pasar PT Sarana Menara Nusantara Tbk – IDX:TOWR - TradingView",
           "Anak usaha TOWR pangkas batas fasilitas kredit SMBC jadi Rp2 triliun - IDNFinancials",
+          "Babak Baru Emiten Grup Djarum, Saham Bisa Melonjak 42%, Lagi Diskon - investor.id",
           "TOWR Mengakhiri Buyback Saham Senilai Rp 500 Miliar - KONTAN"
         ]
       },
@@ -1311,7 +1305,7 @@
         "ma8": 365.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:59.679934+00:00"
+      "_generated_at": "2026-12-25T06:03:08.308057+00:00"
     },
     {
       "ticker": "PTRO",
@@ -1339,10 +1333,10 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
-          "Saham Hapsoro (RATU) dan Prajogo (PTRO) Masuk Daftar Saham Paling Moncer - Bisnis.com - Market",
           "2 Hari Jelang Libur Natal, Pengendali PTRO Tambah Kepemilikan Saham - Emitennews.com",
-          "IHSG Hari Ini Menguat 0,05%: Kredit Korporasi Tumbuh 20,8%, TPIA Setop Buyback Lebih Awal - Ajaib",
-          "Simak Rekomendasi Saham Petrosea (PTRO) yang Cetak Kinerja Moncer per September 2026 - TradingView",
+          "Perusahaan Prajogo Getol Tambah Saham Petrosea (PTRO) - Bisnis.com - Market",
+          "Petrosea (PTRO) Siapkan Rights Issue 168,1 Juta Saham, Simak Jadwal dan Rasionya - Ajaib",
+          "PTRO Right Issue 168 Juta Saham Baru, Intip Profil hingga Rangkaian Aksi Korporasinya - TradingView",
           "Kans Pasar Lanjutkan Rebound Jelang Libur Natal, Buy Saham Ini: BBTN, BRIS, PTRO, VKTR - TopBusiness.id"
         ]
       },
@@ -1362,7 +1356,7 @@
         "ma8": 2281.0
       },
       "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:08:47.707446+00:00"
+      "_generated_at": "2026-12-25T06:02:55.531660+00:00"
     },
     {
       "ticker": "CTRA",
@@ -1413,7 +1407,7 @@
         "ma8": 472.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:03.820295+00:00"
+      "_generated_at": "2026-12-25T06:02:09.946997+00:00"
     },
     {
       "ticker": "HRTA",
@@ -1441,11 +1435,11 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
+          "Kapitalisasi Pasar PT Hartadinata Abadi Tbk – IDX:HRTA - TradingView",
           "Rekomendasi Saham Tim Analis Bareksa: RMKE, HRTA & ARCI - Bareksa.com",
-          "Butuh Dana Beli Bahan Baku Emas, HRTA Private Placement 460 Juta Saham - IDX Channel",
           "HRTA Gold Hadirkan EMASKU® Christmas Gold sebagai Hadiah Natal untuk Orang Terkasih - Olenka",
-          "Hartadinata (HRTA) Berpeluang Tumbuh, Bullion Banking Jadi Katalis - kontan.co.id",
-          "Kuasai 71% Saham HRTA, Terang Anugrah Mantapkan Posisi Pengendali - Lotus Andalan Sekuritas"
+          "Butuh Dana Beli Bahan Baku Emas, HRTA Private Placement 460 Juta Saham - IDX Channel",
+          "Hartadinata (HRTA) Berpeluang Tumbuh, Bullion Banking Jadi Katalis - kontan.co.id"
         ]
       },
       "volume_signal": {
@@ -1464,7 +1458,7 @@
         "ma8": 1348.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:17.720092+00:00"
+      "_generated_at": "2026-12-25T06:02:24.195695+00:00"
     },
     {
       "ticker": "RAJA",
@@ -1494,8 +1488,8 @@
         "headlines": [
           "Rekomendasi Saham Tim Analis Bareksa: BREN, RAJA & PGAS - Bareksa.com",
           "Aksi Borong Happy Hapsoro Kerek Harga Saham, Ini Emiten Jagoan Analis - KONTAN",
-          "Saham RAJA dan RATU Bersinar Ketika IHGS Meredup, Apa yang Perlu Dicermati? - Sinar Harapan - Sinar Harapan",
           "Aksi Borong Happy Hapsoro Kerek Harga Saham, Ini Emiten Jagoan Analis - TradingView",
+          "Saham RAJA dan RATU Bersinar Ketika IHGS Meredup, Apa yang Perlu Dicermati? - Sinar Harapan - Sinar Harapan",
           "Happy Hapsoro Beli RAJA & BUVA dari Pemegang Saham Lain, Ini Tujuannya - CNBC Indonesia"
         ]
       },
@@ -1515,7 +1509,7 @@
         "ma8": 452.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:49.829463+00:00"
+      "_generated_at": "2026-12-25T06:02:57.733517+00:00"
     },
     {
       "ticker": "SSIA",
@@ -1566,7 +1560,7 @@
         "ma8": 1088.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:56.332947+00:00"
+      "_generated_at": "2026-12-25T06:03:04.750611+00:00"
     },
     {
       "ticker": "INCO",
@@ -1594,11 +1588,11 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
+          "Saham Ini Menangi Perebutan Arus Dana 2026, Ada Target Harga Baru - investor.id",
           "Prospek Saham Nikel 2027: ANTM, INCO, MBMA, MDKA Masuk Radar - Bisnis Indonesia Premium",
           "Rekomendasi Saham Hari Ini: MDKA, INCO, dan BRMS - Ajaib",
           "Rekomendasi Saham Tim Analis Bareksa: ASII, ACES & INCO - Bareksa.com",
-          "Royalti Nikel Naik hingga 19%, Ini Rekomendasi Saham Pilihan Analis - kontan.co.id",
-          "Tren Masih Lanjutkan Pelemahan, Analis Rekomendasikan Speculative Buy Saham Ini: AMMN, ASII, INCO, IATA - TopBusiness.id"
+          "BBCA Diburu pada Desember, Ada Saham Lain yang Diborong sepanjang 2026 - investor.id"
         ]
       },
       "volume_signal": {
@@ -1617,7 +1611,7 @@
         "ma8": 3528.0
       },
       "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:08:21.094016+00:00"
+      "_generated_at": "2026-12-25T06:02:27.440730+00:00"
     },
     {
       "ticker": "ISAT",
@@ -1648,8 +1642,8 @@
           "Rekomendasi Saham Hari Ini: MYOR, ISAT, dan BRIS - Ajaib",
           "Cek Rekomendasi Saham BBNI, DKFT, ISAT dan MLPL untuk Perdagangan Hari Ini (23/1) - TradingView",
           "Rekomendasi Saham Tim Analis Bareksa: BREN, INDF & ISAT - Bareksa.com",
-          "TLKM, ISAT, EXCL: Siapa yang Bakal Paling Bertaji? - investor.id",
-          "Intip Rekomendasi Saham ISAT, TLKM, dan EXCL, Ekspansi Bisnis dan AI Jadi Penopang - kontan.co.id"
+          "Dua Anggota Direksi Indosat (ISAT) Tambah Porsi Sahamnya - Emitennews.com",
+          "TLKM, ISAT, EXCL: Siapa yang Bakal Paling Bertaji? - investor.id"
         ]
       },
       "volume_signal": {
@@ -1668,7 +1662,7 @@
         "ma8": 1403.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:26.782236+00:00"
+      "_generated_at": "2026-12-25T06:02:33.488835+00:00"
     },
     {
       "ticker": "TPIA",
@@ -1697,10 +1691,10 @@
         "score": 1.0,
         "headlines": [
           "TPIA Mengakhiri Buyback Saham Senilai Rp 2 Triliun - KONTAN",
-          "Emiten Prajogo Pangestu hentikan buyback saham Rp2 triliun lebih awal - IDNFinancials",
-          "Chandra Asri (TPIA) Setop Buyback Saham Rp2 Triliun - Bisnis.com - Market",
-          "Chandra Asri Pacific (TPIA) Hentikan Buyback Saham Lebih Awal - kontan.co.id",
-          "Proyeksi IHSG Berpeluang ke 5.344, Cek Saham LSIP, MEDC, Hingga TPIA - Bisnis.com - Market"
+          "Buyback TPIA Dihentikan Lebih Awal, Chandra Asri Akhiri Program Rp2 Triliun - Ajaib",
+          "TPIA Mengakhiri Buyback Saham Senilai Rp 2 Triliun - TradingView",
+          "Rekomendasi Saham Tim Analis Bareksa: EXCL, TPIA & PTBA - Bareksa.com",
+          "Chandra Asri (TPIA) Hentikan Buyback Saham Rp2 Triliun Lebih Awal - IDX Channel"
         ]
       },
       "volume_signal": {
@@ -1719,7 +1713,7 @@
         "ma8": 1269.0
       },
       "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:09:00.625954+00:00"
+      "_generated_at": "2026-12-25T06:03:09.596114+00:00"
     },
     {
       "ticker": "AADI",
@@ -1749,9 +1743,9 @@
         "headlines": [
           "Fee Ekspor DSI 0,5% Mulai 2027: $ITMG Paling Tertekan Laba, $AADI Paling Tebal Setorannya - Ajaib",
           "AADI Tetapkan Dividen Interim Rp1.182,74 per Saham, Yield Capai 12,65% - BCA Sekuritas",
-          "Saham ADRO AADI INDF dan ICBP Tawarkan Valuasi Rendah - Limapagi",
           "Lo Kheng Hong Ungkap Alasan & Harga Borong Saham Batu Bara AADI - Bisnis Indonesia Premium",
-          "Prospek Saham Batu Bara pada 2027, AADI dan ITMG Hadapi Tantangan Berbeda - IDX Channel"
+          "AADI, Saham dengan \"Net Foreign Sell\" Tertinggi Sepekan (30 November-4 Desember 2026 - Databoks",
+          "Rekomendasi Saham Tim Analis Bareksa: TOBA & AADI - Bareksa.com"
         ]
       },
       "volume_signal": {
@@ -1770,7 +1764,52 @@
         "ma8": 9262.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:38.544158+00:00"
+      "_generated_at": "2026-12-25T06:01:44.298267+00:00"
+    },
+    {
+      "ticker": "BRPT",
+      "last_price": 665.0,
+      "rsi": 36.2,
+      "macd_hist": 18.16,
+      "ma20": 683.0,
+      "ma50": 876.0,
+      "support": 575.0,
+      "resistance": 810.0,
+      "buy_area": [
+        572.0,
+        690.0
+      ],
+      "tp": [
+        836.0,
+        950.0,
+        1121.0
+      ],
+      "stop_loss": 551.0,
+      "rrr": 1.5,
+      "confidence": 60,
+      "trend_up": false,
+      "sentiment": {
+        "label": "Netral",
+        "score": 0,
+        "headlines": []
+      },
+      "volume_signal": {
+        "ratio": 0.9,
+        "signal": "Normal",
+        "unusual": false
+      },
+      "liquidity": {
+        "avg_daily_value_idr": 353356149525.0,
+        "is_liquid": true
+      },
+      "weekly_trend": {
+        "available": true,
+        "trend_up": false,
+        "macd_bullish": false,
+        "ma8": 711.0
+      },
+      "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
+      "_generated_at": "2026-12-25T06:02:02.417868+00:00"
     },
     {
       "ticker": "MAPA",
@@ -1800,9 +1839,9 @@
         "headlines": [
           "Saham MAPA Masih Menarik dan Simpan Optimisme di Tengah Pelemahan Daya Beli - KONTAN",
           "Proyeksi MAPA — Target Harga untuk 2027 - TradingView",
-          "Anak Usaha Berulah, Telisik Kinerja, dan Tarian Saham MAPA - Emitennews.com",
           "Rekomendasi Saham Tim Analis Bareksa Hari Ini: MDKA, SSIA & MAPA, IHSG Diprediksi Konsolidasi - Bareksa.com",
-          "MAPA Perkenalkan Skechers AERO Elite, Andalkan Bobot Ringan dan Pelat Karbon - SWA.co.id"
+          "Anak Usaha Berulah, Telisik Kinerja, dan Tarian Saham MAPA - Emitennews.com",
+          "MAPA 9M26: Laba Bersih +24% YoY, Sedikit Lampaui Ekspektasi, Ditopang Konsolidasi Sports Direct - Stockbit Snips"
         ]
       },
       "volume_signal": {
@@ -1821,7 +1860,7 @@
         "ma8": 605.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:34.388412+00:00"
+      "_generated_at": "2026-12-25T06:02:41.325686+00:00"
     },
     {
       "ticker": "ICBP",
@@ -1850,10 +1889,10 @@
         "score": 0.6,
         "headlines": [
           "IHSG Berpotensi Menguat, Cek Saham BMRI, ICBP, Hingga INDY - Bisnis.com - Market",
-          "Saham ADRO AADI INDF dan ICBP Tawarkan Valuasi Rendah - Limapagi",
-          "INDF-ICBP Pastikan Aksi Buyback Saham Tidak Langgar Aturan Free Float - IDX Channel",
           "Ekspansi Jadi Katalis Prospek Saham Indofood CBP (ICBP), Cek Rekomendasi Sahamnya - kontan.co.id",
-          "Rekomendasi Saham ICBP Turun Jadi Hold, Ini Penyebab dan Target Harganya - Bareksa.com"
+          "Rekomendasi Saham ICBP Turun Jadi Hold, Ini Penyebab dan Target Harganya - Bareksa.com",
+          "Proyeksi ICBP — Target Harga untuk 2027 - TradingView",
+          "Grup Salim Siapkan Rp2,25 T untuk Buyback INDF, ICBP & LSIP - Ajaib"
         ]
       },
       "volume_signal": {
@@ -1872,7 +1911,58 @@
         "ma8": 6897.0
       },
       "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:08:19.984175+00:00"
+      "_generated_at": "2026-12-25T06:02:26.361752+00:00"
+    },
+    {
+      "ticker": "INDF",
+      "last_price": 7250.0,
+      "rsi": 45.8,
+      "macd_hist": -38.06,
+      "ma20": 7334.0,
+      "ma50": 7012.0,
+      "support": 7025.0,
+      "resistance": 7650.0,
+      "buy_area": [
+        6990.0,
+        7407.0
+      ],
+      "tp": [
+        7722.0,
+        8038.0,
+        8510.0
+      ],
+      "stop_loss": 6935.0,
+      "rrr": 1.5,
+      "confidence": 55,
+      "trend_up": false,
+      "sentiment": {
+        "label": "Positif",
+        "score": 0.33,
+        "headlines": [
+          "IHSG Ditutup Melemah, Simak Rekomendasi Saham AMRT, ELSA, dan INDF Rabu (23/12) - kontan.co.id",
+          "IHSG Tertekan, Serap Saham TLKM, INDF, dan PACK - Emitennews.com",
+          "Rekomendasi Saham AMRT, ELSA, dan INDF - InaKoran",
+          "Rekomendasi Saham Tim Analis Bareksa: BREN, INDF & ISAT - Bareksa.com",
+          "Cek Rekomendasi Saham AMRT, ELSA, dan INDF untuk Rabu (23/12) - kontan.co.id"
+        ]
+      },
+      "volume_signal": {
+        "ratio": 0.49,
+        "signal": "Normal",
+        "unusual": false
+      },
+      "liquidity": {
+        "avg_daily_value_idr": 39507751375.0,
+        "is_liquid": true
+      },
+      "weekly_trend": {
+        "available": true,
+        "trend_up": true,
+        "macd_bullish": true,
+        "ma8": 7238.0
+      },
+      "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
+      "_generated_at": "2026-12-25T06:02:28.626894+00:00"
     },
     {
       "ticker": "INDY",
@@ -1898,7 +1988,7 @@
       "trend_up": false,
       "sentiment": {
         "label": "Positif",
-        "score": 1.0,
+        "score": 0.33,
         "headlines": [
           "IHSG Berpotensi Menguat, Cek Saham BMRI, ICBP, Hingga INDY - Bisnis.com - Market",
           "Saham LQ 45 PER Terendah & Tertinggi (11 Desember 2026), INDY dan MEDC Tertekan - KONTAN",
@@ -1923,7 +2013,7 @@
         "ma8": 1586.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:23.295545+00:00"
+      "_generated_at": "2026-12-25T06:02:29.671856+00:00"
     },
     {
       "ticker": "ITMG",
@@ -1951,8 +2041,8 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
-          "Rekomendasi Saham Tim Analis Bareksa Hari Ini: ACES, EMAS & ITMG - Bareksa.com",
           "Fee Ekspor DSI 0,5% Mulai 2027: $ITMG Paling Tertekan Laba, $AADI Paling Tebal Setorannya - Ajaib",
+          "Rekomendasi Saham Tim Analis Bareksa Hari Ini: ACES, EMAS & ITMG - Bareksa.com",
           "Kontrak Tambang Utama ITMG Indominco Berakhir Maret 2028 - Market - Bloomberg Technoz",
           "Simak Rekomendasi Teknikal Saham SMGR, ITMG, dan MBMA untuk Perdagangan Jumat (18/12) - TradingView",
           "Simak Rekomendasi Teknikal Saham SMGR, ITMG, dan MBMA untuk Perdagangan Jumat (18/12) - kontan.co.id"
@@ -1974,7 +2064,7 @@
         "ma8": 24722.0
       },
       "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:08:27.993697+00:00"
+      "_generated_at": "2026-12-25T06:02:34.924055+00:00"
     },
     {
       "ticker": "MYOR",
@@ -2000,7 +2090,7 @@
       "trend_up": false,
       "sentiment": {
         "label": "Positif",
-        "score": 0.33,
+        "score": 0.5,
         "headlines": [
           "MYOR Dematerialisasi Saham, ini Dampaknya bagi Investor - KabarBursa.com",
           "Bahan Baku dan Promosi Jadi Tantangan Mayora Indah, Bagaimana Prospek Saham MYOR? - TradingView",
@@ -2025,7 +2115,7 @@
         "ma8": 1487.0
       },
       "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:08:40.879184+00:00"
+      "_generated_at": "2026-12-25T06:02:48.456554+00:00"
     },
     {
       "ticker": "PANI",
@@ -2076,7 +2166,7 @@
         "ma8": 3100.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:42.192301+00:00"
+      "_generated_at": "2026-12-25T06:02:49.641984+00:00"
     },
     {
       "ticker": "PGAS",
@@ -2127,7 +2217,7 @@
         "ma8": 1543.0
       },
       "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:08:43.447321+00:00"
+      "_generated_at": "2026-12-25T06:02:50.913298+00:00"
     },
     {
       "ticker": "WIFI",
@@ -2156,10 +2246,10 @@
         "score": 1.0,
         "headlines": [
           "Cara Beli Saham WIFI (Solusi Sinergi Digital/Surge) di Ajaib - Ajaib",
-          "Tanpa Kucurkan Kas Baru, Anak Usaha WIFI Kuasai 87,22 Persen Saham TKP - KabarBursa.com",
-          "Aksi Besar WIFI - investor.id",
           "Saham WIFI Rp4 Triliun Dijual lalu Dibeli Lagi, Ini Penjelasannya - Bareksa.com",
-          "IHSG Menguat 0,17% pada Sesi I Senin (21/12), Saham WIFI dan CPIN Masuk Top Gainers - TradingView"
+          "IHSG Menguat 0,17% pada Sesi I Senin (21/12), Saham WIFI dan CPIN Masuk Top Gainers - TradingView",
+          "IHSG Positif, Buru Saham BBCA, WIFI, dan EMAS - Emitennews.com",
+          "WIFI Siap Investasi Rp 19 Triliun, Saham Diramal Melejit 145% - investor.id"
         ]
       },
       "volume_signal": {
@@ -2178,109 +2268,7 @@
         "ma8": 799.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:09:03.801931+00:00"
-    },
-    {
-      "ticker": "BBRI",
-      "last_price": 2990.0,
-      "rsi": 43.1,
-      "macd_hist": -3.19,
-      "ma20": 3009.0,
-      "ma50": 2943.0,
-      "support": 2790.0,
-      "resistance": 3150.0,
-      "buy_area": [
-        2776.0,
-        3039.0
-      ],
-      "tp": [
-        3347.0,
-        3585.0,
-        3942.0
-      ],
-      "stop_loss": 2752.0,
-      "rrr": 1.5,
-      "confidence": 50,
-      "trend_up": false,
-      "sentiment": {
-        "label": "Positif",
-        "score": 1.0,
-        "headlines": [
-          "​8 Saham Cum Dividen Akhir Desember 2026, Ada BBRI dan BMRI, Yield Tembus 11,4% - kontan.co.id",
-          "Kado Nataru dari Dividen BBRI, BMRI, AMAR, GEMS Hingga NCKL Capai Rp37,4 Triliun - Bisnis Indonesia Premium",
-          "Nasib Baik BBRI setelah Ganti Tahun - investor.id",
-          "Kejar Dividen Akhir 2026: BBRI, BMRI & 4 Saham Cum Date Terakhir - Bareksa.com",
-          "IHSG Menguat 2,23% Sepekan, Saham BBRI dan BMRI Jadi Sorotan Jelang Akhir Tahun - kontan.co.id"
-        ]
-      },
-      "volume_signal": {
-        "ratio": 0.74,
-        "signal": "Normal",
-        "unusual": false
-      },
-      "liquidity": {
-        "avg_daily_value_idr": 579269477100.0,
-        "is_liquid": true
-      },
-      "weekly_trend": {
-        "available": true,
-        "trend_up": false,
-        "macd_bullish": false,
-        "ma8": 3010.0
-      },
-      "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:51.152826+00:00"
-    },
-    {
-      "ticker": "BRPT",
-      "last_price": 665.0,
-      "rsi": 36.2,
-      "macd_hist": 18.16,
-      "ma20": 683.0,
-      "ma50": 876.0,
-      "support": 575.0,
-      "resistance": 810.0,
-      "buy_area": [
-        572.0,
-        690.0
-      ],
-      "tp": [
-        836.0,
-        950.0,
-        1121.0
-      ],
-      "stop_loss": 551.0,
-      "rrr": 1.5,
-      "confidence": 50,
-      "trend_up": false,
-      "sentiment": {
-        "label": "Negatif",
-        "score": -0.33,
-        "headlines": [
-          "Cara Beli Saham BRPT (Barito Pacific) di Ajaib - Ajaib",
-          "Aksi Borong Akhir Tahun Prajogo Pangestu di Saham Barito Pacific (BRPT) - Bisnis Indonesia Premium",
-          "FTSE Coret MEDC dan BRPT dari Dua Indeks Global, Berlaku 21 Desember 2026 - Ajaib",
-          "Saham Hari Ini: BMRI, BRPT, BUKA & HEAL, IHSG Rawan Melemah - Bareksa.com",
-          "IHSG Loyo, Dua Big Banks Tumbang, BRPT Malah Terbang 9,38 Persen - Emitennews.com"
-        ]
-      },
-      "volume_signal": {
-        "ratio": 0.9,
-        "signal": "Normal",
-        "unusual": false
-      },
-      "liquidity": {
-        "avg_daily_value_idr": 353356149525.0,
-        "is_liquid": true
-      },
-      "weekly_trend": {
-        "available": true,
-        "trend_up": false,
-        "macd_bullish": false,
-        "ma8": 711.0
-      },
-      "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:56.365786+00:00"
+      "_generated_at": "2026-12-25T06:03:13.326939+00:00"
     },
     {
       "ticker": "KLBF",
@@ -2309,8 +2297,8 @@
         "score": 1.0,
         "headlines": [
           "Rekomendasi Saham Hari Ini: BBCA, EMTK, KLBF & TPIA - Bareksa.com",
+          "Ekspansi Pasar ASEAN Jadi Katalis, Intip Prospek Saham Kalbe Farma (KLBF) - kontan.co.id",
           "Proyeksi KLBF — Target Harga untuk 2027 - TradingView",
-          "IHSG Menguat 2,57% ke 5.191 pada Jumat (18/12), KLBF, EMTK, BBCA Top Gainers LQ45 - kontan.co.id",
           "Rekomendasi Saham Ajaib Sekuritas Hari Ini (ANTM, ADMR, KLBF) - Ajaib",
           "KLBF siap gelar buyback saham maksimal Rp500 miliar - IDNFinancials"
         ]
@@ -2331,7 +2319,7 @@
         "ma8": 780.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:32.554608+00:00"
+      "_generated_at": "2026-12-25T06:02:39.278920+00:00"
     },
     {
       "ticker": "ADMR",
@@ -2360,10 +2348,10 @@
         "score": 1.0,
         "headlines": [
           "Kapitalisasi Pasar PT Alamtri Minerals Indonesia Tbk – IDX:ADMR - TradingView",
-          "Bisikan Target Terbaru Saham Emiten Boy Thohir ADRO, ADMR, AADI Kala Buyback Jumbo - Bisnis Indonesia Premium",
           "Saham Emiten Boy Thohir Dihitung Ulang, Bisa Melonjak 85% - investor.id",
-          "Prospek Kinerja & Saham ADMR Makin Menarik, Smelter Aluminium Dorong Pertumbuhan Laba - KONTAN",
-          "ADMR Catat Laba 3Q26 USD 143 Juta, Disokong Penjualan Aluminium Perdana - Ajaib"
+          "ADMR Catat Laba 3Q26 USD 143 Juta, Disokong Penjualan Aluminium Perdana - Ajaib",
+          "Tekanan Pasar Berlanjut Menjelang Keputusan The Fed, Intip Saham ADMR, HRTA dan SILO di Hari Ini - SWA.co.id",
+          "Prospek Kinerja & Saham ADMR Makin Menarik, Smelter Aluminium Dorong Pertumbuhan Laba - KONTAN"
         ]
       },
       "volume_signal": {
@@ -2382,7 +2370,7 @@
         "ma8": 1167.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:40.522335+00:00"
+      "_generated_at": "2026-12-25T06:01:46.451437+00:00"
     },
     {
       "ticker": "AKRA",
@@ -2408,13 +2396,13 @@
       "trend_up": false,
       "sentiment": {
         "label": "Positif",
-        "score": 0.33,
+        "score": 0.2,
         "headlines": [
-          "Pengendali Borong AKRA Saat Koreksi Harga, Sinyal Optimisme atau Sekadar Tahan Harga? - KONTAN",
           "Pengendali Emiten SPBU (AKRA) Akumulasi Saham Sepekan Rp13,15 Miliar - Emitennews.com",
+          "Pengendali Borong AKRA Saat Koreksi Harga, Sinyal Optimisme atau Sekadar Tahan Harga? - KONTAN",
+          "Simak Rekomendasi Teknikal Saham untuk Kamis (9/7): TLKM, INKP, dan AKRA - TradingView",
           "Rekomendasi Saham Hari Ini: AKRA, TAPG, dan ESSA, Cek Target Harganya - Ajaib",
-          "Pengendali Lanjut Beli Saham AKRA, Total Kini Koleksi 64,695 Persen - Lotus Andalan Sekuritas",
-          "Arthakencana Rayatama borong lagi 950 ribu saham AKRA - IDNFinancials"
+          "Rekomendasi Saham Tim Analis Bareksa: JSMR, AKRA & ELSA, IHSG Berpeluang Rebound - Bareksa.com"
         ]
       },
       "volume_signal": {
@@ -2433,7 +2421,7 @@
         "ma8": 1271.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:42.581430+00:00"
+      "_generated_at": "2026-12-25T06:01:48.763860+00:00"
     },
     {
       "ticker": "AMMN",
@@ -2465,7 +2453,7 @@
           "Rekomendasi Saham Tim Analis Bareksa: HMSP, UNTR & AMMN - Bareksa.com",
           "Harga Emas dan Tembaga Rebound, Cermati Prospek Saham ARCI, AMMN, ANTM, dan MDKA - KONTAN",
           "IHSG Ditutup Melemah ke 5.186,45, Saham TLKM hingga AMMN Jadi Pemberat - digtara.com",
-          "Tren Masih Lanjutkan Pelemahan, Analis Rekomendasikan Speculative Buy Saham Ini: AMMN, ASII, INCO, IATA - TopBusiness.id"
+          "IHSG Ditutup Melemah ke 5.186,45, Terganjal Laju TLKM & AMMN Cs - Bisnis.com - Market"
         ]
       },
       "volume_signal": {
@@ -2484,7 +2472,7 @@
         "ma8": 3552.0
       },
       "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:07:43.513229+00:00"
+      "_generated_at": "2026-12-25T06:01:49.681045+00:00"
     },
     {
       "ticker": "ANTM",
@@ -2510,13 +2498,13 @@
       "trend_up": false,
       "sentiment": {
         "label": "Positif",
-        "score": 0.33,
+        "score": 1.0,
         "headlines": [
+          "Prospek & Rekomendasi Saham ANTM 2027 - Bloomberg Technoz",
+          "Harga Emas Antam (ANTM) Logam Mulia Jumat Naik Tipis, Emas Dunia (XAUUSD) Menghijau! - Sinar Harapan - Sinar Harapan",
           "Prospek Saham Nikel 2027: ANTM, INCO, MBMA, MDKA Masuk Radar - Bisnis Indonesia Premium",
           "Cermati Rekomendasi Teknikal Saham BBRI, ANTM dan DEWA untuk Selasa (22/12) - kontan.co.id",
-          "Saham ANTM: Laba 9M26 Melonjak 46%, Saham Tertekan Harga Emas - Ajaib",
-          "Harga Emas Antam (ANTM) Logam Mulia Rabu Turun, Emas Dunia (XAUUSD) Terkoreksi - Sinar Harapan - Sinar Harapan",
-          "Direktur Antam Handi Sutanto Mulai Koleksi Saham, Borong 6.000 Lembar ANTM - Pasardana"
+          "Saham ANTM: Laba 9M26 Melonjak 46%, Saham Tertekan Harga Emas - Ajaib"
         ]
       },
       "volume_signal": {
@@ -2535,7 +2523,7 @@
         "ma8": 2678.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:45.875315+00:00"
+      "_generated_at": "2026-12-25T06:01:52.042207+00:00"
     },
     {
       "ticker": "ARTO",
@@ -2562,13 +2550,7 @@
       "sentiment": {
         "label": "Netral",
         "score": 0,
-        "headlines": [
-          "Kapitalisasi Pasar PT Bank Jago Tbk – IDX:ARTO - TradingView",
-          "Asing Borong BBCA dan ARTO, Saham Big Banks Dilepas! - Kontan TV",
-          "Rekomendasi Saham Tim Analis Bareksa: BBYB, INDF & ARTO - Bareksa.com",
-          "Asing Net Buy BBCA dan ARTO Sesi I (22/12), Net Sell BBRI, BBNI, BRIS, dan BMRI - TradingView",
-          "Bank Jago siapkan 38,5 juta saham lewat program MESOP - IDNFinancials"
-        ]
+        "headlines": []
       },
       "volume_signal": {
         "ratio": 0.55,
@@ -2586,7 +2568,7 @@
         "ma8": 525.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:46.881387+00:00"
+      "_generated_at": "2026-12-25T06:01:53.013536+00:00"
     },
     {
       "ticker": "BBNI",
@@ -2614,10 +2596,10 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
-          "Cek Rekomendasi Saham BBNI, DKFT, ISAT dan MLPL untuk Perdagangan Hari Ini (23/1) - TradingView",
           "BBNI ambil alih 67% saham BRIDS, siapkan dana Rp770,5 miliar - IDNFinancials",
+          "Cek Rekomendasi Saham BBNI, DKFT, ISAT dan MLPL untuk Perdagangan Hari Ini (23/1) - TradingView",
           "Streamlining BUMN, BNI Caplok 67% Saham Sekuritas Milik BRI Rp770 M - CNBC Indonesia",
-          "Rogoh Kocek Rp770,5 M, BBNI Akuisisi 67% Saham BRIDS - investor.id",
+          "Konsolidasi Sekuritas BUMN Dimulai, BNI Ambil Alih 402 Juta Saham BRIDS dari BRI - Kontan TV",
           "BNI Akuisisi 67% Saham BRIDS dari BRI Senilai Rp770,5 Miliar - Bisnis.com - Market"
         ]
       },
@@ -2637,58 +2619,7 @@
         "ma8": 3469.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:49.960953+00:00"
-    },
-    {
-      "ticker": "BBTN",
-      "last_price": 905.0,
-      "rsi": 24.3,
-      "macd_hist": -6.8,
-      "ma20": 966.0,
-      "ma50": 958.0,
-      "support": 890.0,
-      "resistance": 1080.0,
-      "buy_area": [
-        886.0,
-        976.0
-      ],
-      "tp": [
-        946.0,
-        972.0,
-        1080.0
-      ],
-      "stop_loss": 878.0,
-      "rrr": 1.52,
-      "confidence": 45,
-      "trend_up": false,
-      "sentiment": {
-        "label": "Positif",
-        "score": 1.0,
-        "headlines": [
-          "Kans Pasar Lanjutkan Rebound Jelang Libur Natal, Buy Saham Ini: BBTN, BRIS, PTRO, VKTR - TopBusiness.id",
-          "Rekomendasi Saham Hari Ini: BBTN, MBMA, MAPI & PGEO - Bareksa.com",
-          "Proyeksi BBTN — Target Harga untuk 2027 - TradingView",
-          "Pemerintah Kaji Insentif Pajak Pasar Modal, Saham BSDE, SMGR, dan BBTN Berpotensi Diuntungkan - Ajaib",
-          "Reliance Sekuritas Jagokan 4 Saham Ini, Ada BBTN hingga VKTR - InvestorTrust"
-        ]
-      },
-      "volume_signal": {
-        "ratio": 0.65,
-        "signal": "Normal",
-        "unusual": false
-      },
-      "liquidity": {
-        "avg_daily_value_idr": 10983136975.0,
-        "is_liquid": true
-      },
-      "weekly_trend": {
-        "available": true,
-        "trend_up": false,
-        "macd_bullish": false,
-        "ma8": 964.0
-      },
-      "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:52.181597+00:00"
+      "_generated_at": "2026-12-25T06:01:56.162342+00:00"
     },
     {
       "ticker": "BRMS",
@@ -2719,8 +2650,8 @@
           "Rekomendasi Saham Hari Ini: AMRT, BRMS, JPFA & SSIA - Bareksa.com",
           "Cara Beli Saham BRMS (Bumi Resources Minerals) di Ajaib - Ajaib",
           "Indeks Bisnis-27 Dibuka Menguat, Saham BRMS–MEDC ke Zona Hijau - Bisnis.com - Market",
-          "Saham BUMI dan BRMS di Tepi Jurang - investor.id",
-          "Saham BRMS dan BRPT Tertekan Jelang Pengumuman Rebalancing MSCI Besok - IDX Channel"
+          "Saham BRMS dan BRPT Tertekan Jelang Pengumuman Rebalancing MSCI Besok - IDX Channel",
+          "MSCI Hapus 8 Saham Indonesia dari Indeks, BRPT dan BRMS Keluar dari Global Standard - Veritask"
         ]
       },
       "volume_signal": {
@@ -2739,58 +2670,7 @@
         "ma8": 288.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:55.235190+00:00"
-    },
-    {
-      "ticker": "BSDE",
-      "last_price": 378.0,
-      "rsi": 17.9,
-      "macd_hist": -0.64,
-      "ma20": 411.0,
-      "ma50": 451.0,
-      "support": 372.0,
-      "resistance": 476.0,
-      "buy_area": [
-        370.0,
-        415.0
-      ],
-      "tp": [
-        394.0,
-        406.0,
-        476.0
-      ],
-      "stop_loss": 367.0,
-      "rrr": 1.45,
-      "confidence": 45,
-      "trend_up": false,
-      "sentiment": {
-        "label": "Positif",
-        "score": 1.0,
-        "headlines": [
-          "Ekacentra Usahamaju Lepas 25,63% Saham Bumi Serpong Damai (BSDE), Ini Pemilik Barunya - kontan.co.id",
-          "Gelar Reorganisasi Internal, Saham BSD City (BSDE) Senilai Rp 2,07 Triliun Berpindah Tangan - InvestorTrust",
-          "BSDE mengungkap pengalihan 5,42 miliar saham at... - Pluang",
-          "Pemerintah Kaji Insentif Pajak Pasar Modal, Saham BSDE, SMGR, dan BBTN Berpotensi Diuntungkan - Ajaib",
-          "Ada Transaksi Nego Jumbo Rp2,07 Triliun di Saham BSDE, Jumlah Sahamnya Mirip Kepemilikan Ekacentra - IDX Channel"
-        ]
-      },
-      "volume_signal": {
-        "ratio": 0.23,
-        "signal": "Normal",
-        "unusual": false
-      },
-      "liquidity": {
-        "avg_daily_value_idr": 6934199080.0,
-        "is_liquid": true
-      },
-      "weekly_trend": {
-        "available": true,
-        "trend_up": false,
-        "macd_bullish": false,
-        "ma8": 431.0
-      },
-      "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:57.527847+00:00"
+      "_generated_at": "2026-12-25T06:02:01.316214+00:00"
     },
     {
       "ticker": "BUMI",
@@ -2818,11 +2698,11 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
+          "Prahara Saham Bumi Resources (BUMI) - investor.id",
           "Dividen Saham Bumi Resources (BUMI) 2026: Jadwal, Yield, dan Riwayat Pembayaran - Ajaib",
           "Ekacentra Usahamaju Lepas 25,63% Saham Bumi Serpong Damai (BSDE), Ini Pemilik Barunya - kontan.co.id",
           "Seremoni Pencatatan Perdana Saham PT Bumi Atsiri Prima Tbk (BUAT) di Bursa Efek Indonesia - PT Bursa Efek Indonesia",
-          "BUMI, Saham dengan Frekuensi Perdagangan Tertinggi pada November 2026 - Databoks",
-          "Arus Deras Saham Bumi Resources (BUMI) - investor.id"
+          "BUMI, Saham dengan Frekuensi Perdagangan Tertinggi pada November 2026 - Databoks"
         ]
       },
       "volume_signal": {
@@ -2841,7 +2721,7 @@
         "ma8": 132.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:59.612429+00:00"
+      "_generated_at": "2026-12-25T06:02:05.701364+00:00"
     },
     {
       "ticker": "CPIN",
@@ -2873,7 +2753,7 @@
           "IHSG Menguat 0,17% pada Sesi I Senin (21/12), Saham WIFI dan CPIN Masuk Top Gainers - TradingView",
           "Rekomendasi Saham Hari Ini: MYOR, TPIA, dan CPIN - Ajaib",
           "Harga Ayam Menguat, Cermati Rekomendasi Saham CPIN, JPFA, MAIN - pertanian.go.id",
-          "Rekomendasi Saham Hari Ini: ARTO, CPIN, MYOR & UNVR, IHSG Diprediksi Bergerak Terbatas - Bareksa.com"
+          "Rekomendasi Saham Hari Ini: BMRI, CPIN, MEDC & ISAT - Bareksa.com"
         ]
       },
       "volume_signal": {
@@ -2892,7 +2772,7 @@
         "ma8": 2272.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:02.893428+00:00"
+      "_generated_at": "2026-12-25T06:02:08.793566+00:00"
     },
     {
       "ticker": "DEWA",
@@ -2922,8 +2802,8 @@
         "headlines": [
           "Saham DEWA (Darma Henwa): Profil Bisnis, Pemegang Saham & Prospek 2026 - Ajaib",
           "Prospek Anyar Saham DEWA Usai Raih Kontrak Triliunan dari PTBA - Bisnis Indonesia Premium",
-          "⛏️ DEWA Guidance 2027: Volume Overburden Removal +19–25% YoY - Stockbit Snips",
           "Cermati Rekomendasi Teknikal Saham BBRI, ANTM dan DEWA untuk Selasa (22/12) - kontan.co.id",
+          "⛏️ DEWA Guidance 2027: Volume Overburden Removal +19–25% YoY - Stockbit Snips",
           "19 Tahun Investasi Saham DEWA Cuma Kantongi Dividen Rp1,5 - Market - Bloomberg Technoz"
         ]
       },
@@ -2943,7 +2823,7 @@
         "ma8": 246.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:05.761948+00:00"
+      "_generated_at": "2026-12-25T06:02:12.015920+00:00"
     },
     {
       "ticker": "ELSA",
@@ -2994,7 +2874,7 @@
         "ma8": 599.0
       },
       "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:08:07.860822+00:00"
+      "_generated_at": "2026-12-25T06:02:14.222129+00:00"
     },
     {
       "ticker": "EMTK",
@@ -3045,7 +2925,7 @@
         "ma8": 268.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:08.908943+00:00"
+      "_generated_at": "2026-12-25T06:02:15.235748+00:00"
     },
     {
       "ticker": "ERAA",
@@ -3073,9 +2953,9 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
-          "EraBlue Kedatangan Investor Asal China, Bisnis Ritel Elektronik ERAA Kian Menjanjikan - KONTAN",
           "Analisis Saham ERAA: iPhone, Erablue, dan Buyback - Pluang",
           "Harga saham merosot 14%, Erajaya lanjut buyback Rp150 miliar - IDNFinancials",
+          "ERAA Gandeng CDH Investments, Berikut Katalis dan Risiko yang Perlu Dicermati. - kontan.co.id",
           "Ditopang iPhone 18 & Ekspansi Erablue, Target Harga Saham ERAA Naik Jadi Rp850 - Bareksa.com",
           "Program Mesop, Direktur Ini Tambah Saham Erajaya Swasembada (ERAA) - Emitennews.com"
         ]
@@ -3096,7 +2976,7 @@
         "ma8": 497.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:11.159332+00:00"
+      "_generated_at": "2026-12-25T06:02:17.286936+00:00"
     },
     {
       "ticker": "ESSA",
@@ -3125,10 +3005,10 @@
         "score": 1.0,
         "headlines": [
           "Rekomendasi Saham Hari Ini: MEDC, ESSA, dan TAPG - Ajaib",
+          "Kapitalisasi Pasar PT ESSA Industries Indonesia Tbk – IDX:ESSA - TradingView",
           "Rekomendasi Saham Hari Ini: ACES, ESSA, JPFA & PGAS, IHSG Diprediksi Lanjutkan Koreksi - Bareksa.com",
-          "Membedah Prospek Saham ESSA: Ditopang Kontrak Gas 20 Tahun dan Tantangan Harga Amonia - KONTAN",
-          "ESSA Kesulitan Memanfaatkan Gap Naik di 520 di Tengah Rencana Public Expose Perseroan - fxstreet-id.com",
-          "Bank Julius Baer beli 10 juta saham ESSA - IDNFinancials"
+          "Bank Julius Baer beli 10 juta saham ESSA - IDNFinancials",
+          "ESSA Kesulitan Memanfaatkan Gap Naik di 520 di Tengah Rencana Public Expose Perseroan - fxstreet-id.com"
         ]
       },
       "volume_signal": {
@@ -3147,7 +3027,7 @@
         "ma8": 500.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:12.279913+00:00"
+      "_generated_at": "2026-12-25T06:02:18.501228+00:00"
     },
     {
       "ticker": "EXCL",
@@ -3177,9 +3057,9 @@
         "headlines": [
           "IHSG Menguat Tipis, Simak Rekomendasi Saham CPIN, EXCL, dan UNTR - kontan.co.id",
           "Rekomendasi Saham Tim Analis Bareksa: EXCL, TPIA & PTBA - Bareksa.com",
-          "XLSMART (EXCL) Siapkan Buyback Saham Rp1 Triliun, Periode hingga Februari 2027 - IDX Channel",
           "Rekomendasi Saham Hari Ini: TPIA, INCO, dan EXCL - Ajaib",
-          "TLKM, ISAT, EXCL: Siapa yang Bakal Paling Bertaji? - investor.id"
+          "XLSMART (EXCL) Siapkan Buyback Saham Rp1 Triliun, Periode hingga Februari 2027 - IDX Channel",
+          "EXCL siapkan Rp1 triliun untuk buyback saham, ini jadwalnya - IDNFinancials"
         ]
       },
       "volume_signal": {
@@ -3198,7 +3078,7 @@
         "ma8": 1728.0
       },
       "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:08:13.428050+00:00"
+      "_generated_at": "2026-12-25T06:02:19.613743+00:00"
     },
     {
       "ticker": "GGRM",
@@ -3228,9 +3108,9 @@
         "headlines": [
           "Laba GGRM Naik 300% dan Saham Melonjak 15% Sebulan, Masihkah Saham Rokok Menarik Jelang 2027? - Ajaib",
           "GGRM Suntik Modal Rp 100 Miliar ke Anak Usaha Untuk Proyek Tol Kediri - Tulungagung - kontan.co.id",
-          "Gudang Garam (GGRM) Suntik Modal Rp100 Miliar ke Anak Usaha Surya Sapta Agung Tol - PintarSaham",
           "Gudang Garam (GGRM) Tambah Modal Pengelola Tol Kediri-Tulungagung - Bisnis.com - Market",
-          "Gudang Garam suntik modal jalan tol Kediri-Tulungagung Rp100 miliar - IDNFinancials"
+          "Gudang Garam suntik modal jalan tol Kediri-Tulungagung Rp100 miliar - IDNFinancials",
+          "Gudang Garam (GGRM) Tak Main-main - investor.id"
         ]
       },
       "volume_signal": {
@@ -3249,7 +3129,7 @@
         "ma8": 16394.0
       },
       "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:08:14.568896+00:00"
+      "_generated_at": "2026-12-25T06:02:20.688073+00:00"
     },
     {
       "ticker": "HRUM",
@@ -3278,10 +3158,10 @@
         "score": 1.0,
         "headlines": [
           "Saham HRUM: Harum Energy Hentikan Buyback Lebih Awal - Ajaib",
-          "Transaksi Nego Rp4,46 Triliun di Saham HRUM, Pengendali Ungkap Restrukturisasi Internal - IDX Channel",
           "Keluarga Barki lepas Rp4,46 triliun saham HRUM ke afiliasi - IDNFinancials",
-          "Transaksi Rp 4,46 Triliun, Kepemilikan 50% Saham HRUM Berpindah Kantong - KONTAN",
-          "Adu Kinerja Laba MBMA dan HRUM Jelang Pengetatan Kuota Nikel - Emitennews.com"
+          "Transaksi Nego Rp4,46 Triliun di Saham HRUM, Pengendali Ungkap Restrukturisasi Internal - IDX Channel",
+          "Kepemilikan Saham Harum Energy (HRUM) Berubah, Bara Sejahtera Kini Kuasai 50,09% - kontan.co.id",
+          "Aksi Divestasi Jumbo! Karunia Bara Perkasa Lepas 6,75 Miliar Saham HRUM, Kepemilikan Susut dari 79,79% Jadi 29,79% - Pasardana"
         ]
       },
       "volume_signal": {
@@ -3300,58 +3180,7 @@
         "ma8": 658.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:18.827561+00:00"
-    },
-    {
-      "ticker": "INDF",
-      "last_price": 7250.0,
-      "rsi": 45.8,
-      "macd_hist": -38.06,
-      "ma20": 7334.0,
-      "ma50": 7012.0,
-      "support": 7025.0,
-      "resistance": 7650.0,
-      "buy_area": [
-        6990.0,
-        7407.0
-      ],
-      "tp": [
-        7722.0,
-        8038.0,
-        8510.0
-      ],
-      "stop_loss": 6935.0,
-      "rrr": 1.5,
-      "confidence": 45,
-      "trend_up": false,
-      "sentiment": {
-        "label": "Netral",
-        "score": 0.0,
-        "headlines": [
-          "IHSG Ditutup Melemah, Simak Rekomendasi Saham AMRT, ELSA, dan INDF Rabu (23/12) - kontan.co.id",
-          "IHSG Tertekan, Serap Saham TLKM, INDF, dan PACK - Emitennews.com",
-          "Rekomendasi Saham AMRT, ELSA, dan INDF - InaKoran",
-          "Saham ADRO AADI INDF dan ICBP Tawarkan Valuasi Rendah - Limapagi",
-          "Rekomendasi Saham Tim Analis Bareksa: INDF, SMRA & BBNI - Bareksa.com"
-        ]
-      },
-      "volume_signal": {
-        "ratio": 0.49,
-        "signal": "Normal",
-        "unusual": false
-      },
-      "liquidity": {
-        "avg_daily_value_idr": 39507751375.0,
-        "is_liquid": true
-      },
-      "weekly_trend": {
-        "available": true,
-        "trend_up": true,
-        "macd_bullish": true,
-        "ma8": 7238.0
-      },
-      "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:08:22.261098+00:00"
+      "_generated_at": "2026-12-25T06:02:25.267426+00:00"
     },
     {
       "ticker": "INTP",
@@ -3383,7 +3212,7 @@
           "Proyeksi INTP — Target Harga untuk 2027 - TradingView",
           "Jangkar Saham Semen SMGR, INTP di Akhir 2026 - Bisnis Indonesia Premium",
           "Cek Rekomendasi Teknikal Saham BBRI, INDF, dan INTP untuk Selasa (8/12) - kontan.co.id",
-          "Indocement Buyback Saham Rp 750 Miliar, Bos INTP: Harga Kami Undervalue - Kompas.com"
+          "IHSG Berpeluang Kembali ke Zona Hijau, Amati Saham BBCA, PTRO, BBYB, KOTA, GGRM, dan INTP - SWA.co.id"
         ]
       },
       "volume_signal": {
@@ -3402,7 +3231,7 @@
         "ma8": 6069.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:25.555252+00:00"
+      "_generated_at": "2026-12-25T06:02:32.211741+00:00"
     },
     {
       "ticker": "JPFA",
@@ -3432,9 +3261,9 @@
         "headlines": [
           "Rekomendasi Saham Hari Ini: AMRT, BRMS, JPFA & SSIA - Bareksa.com",
           "Mirae Asset Rekomendasikan Akumulasi Saham Poultry, JPFA dan CPIN Jadi Pilihan - TopBusiness.id",
-          "Saham LQ45 dengan PER Terendah Tertinggi (14 Desember 2026), JPFA Menguat 1,50% - KONTAN",
           "Proyeksi JPFA — Target Harga untuk 2027 - TradingView",
-          "Uji Tangguh Saham JPFA Saat Harga Komoditas Bebani Margin - Bisnis Indonesia Premium"
+          "Uji Tangguh Saham JPFA Saat Harga Komoditas Bebani Margin - Bisnis Indonesia Premium",
+          "Harga Ayam Menguat, Cermati Rekomendasi Saham CPIN, JPFA, MAIN - pertanian.go.id"
         ]
       },
       "volume_signal": {
@@ -3453,7 +3282,7 @@
         "ma8": 1416.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:29.143926+00:00"
+      "_generated_at": "2026-12-25T06:02:36.113421+00:00"
     },
     {
       "ticker": "KIJA",
@@ -3482,10 +3311,10 @@
         "score": 1.0,
         "headlines": [
           "Rekomendasi Saham Tim Analis Bareksa: MBMA, KIJA & HMSP - Bareksa.com",
+          "Kapitalisasi Pasar PT Kawasan Industri Jababeka Tbk Class A – IDX:KIJA - TradingView",
           "KIJA Akuisisi Kawasan Industri di Jawa Tengah - Emitennews.com",
           "Saham KIJA Melonjak 34%, Sucor Sekuritas Masih Melihat Ruang Naik Menuju Rp 250 - kontan.co.id",
-          "Rekomendasi Saham Hari Ini: ARCI, DEWA, KIJA, – TLKM Siap Buyback Rp2.290 - Ajaib",
-          "Pasar bisa Kembali Tancap Gas, Enam Saham Ini Jadi Pilihan Buy: ASII, BBRI, GOTO, EMAS, KIJA, dan CMRY - TopBusiness.id"
+          "Rekomendasi Saham Hari Ini: ARCI, DEWA, KIJA, – TLKM Siap Buyback Rp2.290 - Ajaib"
         ]
       },
       "volume_signal": {
@@ -3504,7 +3333,7 @@
         "ma8": 110.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:31.390352+00:00"
+      "_generated_at": "2026-12-25T06:02:38.234636+00:00"
     },
     {
       "ticker": "MAPI",
@@ -3534,9 +3363,9 @@
         "headlines": [
           "Rekomendasi Saham Hari Ini: BBTN, MBMA, MAPI & PGEO - Bareksa.com",
           "Harga Saham MAP Boga (MAPB) Menguat, Bakal Bawa Shake Shack ke Tanah Air! - Sinar Harapan - Sinar Harapan",
+          "Pilah-Pilih Saham ICBP, MYOR, HERO, Hingga MAPI Jelang Libur Nataru - Bisnis Indonesia Premium",
           "FTSE Pangkas Bobot Saham MAPI Jadi 12,7% Usai Tender Offer - Fenesia Media Digital",
-          "14 Saham HSC RI Didepak FTSE Russell! Ada BRIS, MTEL hingga MAPI - Kontan TV",
-          "Pilah-Pilih Saham ICBP, MYOR, HERO, Hingga MAPI Jelang Libur Nataru - Bisnis Indonesia Premium"
+          "14 Saham HSC RI Didepak FTSE Russell! Ada BRIS, MTEL hingga MAPI - Kontan TV"
         ]
       },
       "volume_signal": {
@@ -3555,109 +3384,7 @@
         "ma8": 1052.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:35.567368+00:00"
-    },
-    {
-      "ticker": "MBMA",
-      "last_price": 384.0,
-      "rsi": 42.9,
-      "macd_hist": -1.26,
-      "ma20": 385.0,
-      "ma50": 353.0,
-      "support": 336.0,
-      "resistance": 418.0,
-      "buy_area": [
-        334.0,
-        389.0
-      ],
-      "tp": [
-        470.0,
-        526.0,
-        612.0
-      ],
-      "stop_loss": 327.0,
-      "rrr": 1.51,
-      "confidence": 45,
-      "trend_up": false,
-      "sentiment": {
-        "label": "Positif",
-        "score": 0.5,
-        "headlines": [
-          "Rekomendasi Saham Tim Analis Bareksa: MBMA, KIJA & HMSP - Bareksa.com",
-          "Prospek Saham Nikel 2027: ANTM, INCO, MBMA, MDKA Masuk Radar - Bisnis Indonesia Premium",
-          "Merdeka Battery (MBMA) Akhiri Buyback Saham Rp1,38 Triliun - IDX Channel",
-          "Saham MBMA Turun 1,98% Usai RUPSLB, Simak Analisis Teknikalnya - TradingView",
-          "RKAB Nikel 2027 Dipangkas, Dampaknya Beda untuk NCKL, INCO, dan MBMA - Ajaib"
-        ]
-      },
-      "volume_signal": {
-        "ratio": 0.43,
-        "signal": "Normal",
-        "unusual": false
-      },
-      "liquidity": {
-        "avg_daily_value_idr": 48294537320.0,
-        "is_liquid": true
-      },
-      "weekly_trend": {
-        "available": true,
-        "trend_up": true,
-        "macd_bullish": false,
-        "ma8": 362.0
-      },
-      "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:08:36.491494+00:00"
-    },
-    {
-      "ticker": "MDKA",
-      "last_price": 1825.0,
-      "rsi": 22.8,
-      "macd_hist": -4.22,
-      "ma20": 1928.0,
-      "ma50": 1989.0,
-      "support": 1745.0,
-      "resistance": 2270.0,
-      "buy_area": [
-        1736.0,
-        1948.0
-      ],
-      "tp": [
-        1999.0,
-        2115.0,
-        2289.0
-      ],
-      "stop_loss": 1709.0,
-      "rrr": 1.5,
-      "confidence": 45,
-      "trend_up": false,
-      "sentiment": {
-        "label": "Positif",
-        "score": 1.0,
-        "headlines": [
-          "Prospek Saham Nikel 2027: ANTM, INCO, MBMA, MDKA Masuk Radar - Bisnis Indonesia Premium",
-          "Rekomendasi Saham Hari Ini: MDKA, INCO, dan BRMS - Ajaib",
-          "IHSG Diprediksi Terkoreksi ke Rentang 4.763-4.845, Ini Analisa Saham DEWA-MDKA - IDX Channel",
-          "Rekomendasi Saham Hari Ini: AMRT, BBNI, BREN & MDKA, IHSG Berpeluang Rebound - Bareksa.com",
-          "MDKA Catat Laba USD157 Juta Saat Saham Tertekan - Lensa Hukum"
-        ]
-      },
-      "volume_signal": {
-        "ratio": 0.33,
-        "signal": "Normal",
-        "unusual": false
-      },
-      "liquidity": {
-        "avg_daily_value_idr": 55756948800.0,
-        "is_liquid": true
-      },
-      "weekly_trend": {
-        "available": true,
-        "trend_up": false,
-        "macd_bullish": false,
-        "ma8": 1919.0
-      },
-      "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:37.643233+00:00"
+      "_generated_at": "2026-12-25T06:02:42.586089+00:00"
     },
     {
       "ticker": "MEDC",
@@ -3689,7 +3416,7 @@
           "Saham vs Obligasi MEDC: Saat Dividen Nihil, Kupon Tetap Berjalan - Emitennews.com",
           "Saham MEDC dan BRPT Keluar dari Indeks FTSE, Ini Dampaknya - Bareksa.com",
           "Proyeksi IHSG Berpeluang ke 5.344, Cek Saham LSIP, MEDC, Hingga TPIA - Bisnis.com - Market",
-          "Manajemen MEDC Ungkap Alasan Tarik Kredit Bank US$ 400 Juta - KONTAN"
+          "Saham MEDC dan BRPT Keluar dari Indeks FTSE Russell, Cermati Kinerja dan Strateginya - KONTAN"
         ]
       },
       "volume_signal": {
@@ -3708,7 +3435,7 @@
         "ma8": 1194.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:38.792442+00:00"
+      "_generated_at": "2026-12-25T06:02:46.133283+00:00"
     },
     {
       "ticker": "MIKA",
@@ -3759,7 +3486,7 @@
         "ma8": 1383.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:39.753062+00:00"
+      "_generated_at": "2026-12-25T06:02:47.335388+00:00"
     },
     {
       "ticker": "PTBA",
@@ -3791,7 +3518,7 @@
           "Rekomendasi Saham Hari Ini: PTBA, DOID, dan WIFI - Ajaib",
           "Kinerja Melesat, Saham Tambang BUMN Ini Makin Seksi, Analis Target Harga Rp 4.000 - kontan.co.id",
           "Rekomendasi Saham Tim Analis Bareksa: EXCL, TPIA & PTBA - Bareksa.com",
-          "IHSG Diproyeksikan Lanjutkan Penguatan hingga 5.520, Cek Analisa Saham AMRT-PTBA - IDX Channel"
+          "Prospek Anyar Saham DEWA Usai Raih Kontrak Triliunan dari PTBA - Bisnis Indonesia Premium"
         ]
       },
       "volume_signal": {
@@ -3810,7 +3537,7 @@
         "ma8": 3020.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:46.632531+00:00"
+      "_generated_at": "2026-12-25T06:02:54.202823+00:00"
     },
     {
       "ticker": "SCMA",
@@ -3841,8 +3568,8 @@
           "Bedah Saham SCMA (Surya Citra Media): Profil, Prospek dan Cara Beli - Ajaib",
           "Proyeksi SCMA — Target Harga untuk 2027 - TradingView",
           "SCMA tebar dividen Rp533,4 miliar usai harga saham anjlok - IDNFinancials",
-          "Harga Wajar Saham SCMA (Surya Citra Media) - Ajaib",
-          "SCMA Kurangi Modal 10,4 Miliar Saham, Free Float & EPS Potensi Naik? - Emitennews.com"
+          "SCMA Kurangi Modal 10,4 Miliar Saham, Free Float & EPS Potensi Naik? - Emitennews.com",
+          "Harga Wajar Saham SCMA (Surya Citra Media) - Ajaib"
         ]
       },
       "volume_signal": {
@@ -3861,7 +3588,58 @@
         "ma8": 134.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:51.830449+00:00"
+      "_generated_at": "2026-12-25T06:03:00.148690+00:00"
+    },
+    {
+      "ticker": "SMGR",
+      "last_price": 1395.0,
+      "rsi": 25.9,
+      "macd_hist": -17.92,
+      "ma20": 1504.0,
+      "ma50": 1483.0,
+      "support": 1365.0,
+      "resistance": 1605.0,
+      "buy_area": [
+        1358.0,
+        1519.0
+      ],
+      "tp": [
+        1472.0,
+        1522.0,
+        1605.0
+      ],
+      "stop_loss": 1344.0,
+      "rrr": 1.51,
+      "confidence": 45,
+      "trend_up": false,
+      "sentiment": {
+        "label": "Positif",
+        "score": 0.5,
+        "headlines": [
+          "SMGR Jual Saham Anak Usaha Rp3,5 M, Koperasi & BUMDes Jadi Pembeli - CNBC Indonesia",
+          "Anak Usaha SMGR Lepas 52 Persen Saham SMOR ke 6 BUMDes dan KWSG - Infobanknews",
+          "Pasokan Batubara DMO Berpeluang Dongkrak Penjualan SMGR, Simak Rekomendasi Sahamnya - kontan.co.id",
+          "Penjualan 11M26 Tumbuh 0,2 Persen, Laba 2027 SMGR Diproyeksi Rp1 Triliun - KabarBursa.com",
+          "Simak Rekomendasi Teknikal Saham SMGR, ITMG, dan MBMA untuk Perdagangan Jumat (18/12) - TradingView"
+        ]
+      },
+      "volume_signal": {
+        "ratio": 0.66,
+        "signal": "Normal",
+        "unusual": false
+      },
+      "liquidity": {
+        "avg_daily_value_idr": 11066126800.0,
+        "is_liquid": true
+      },
+      "weekly_trend": {
+        "available": true,
+        "trend_up": false,
+        "macd_bullish": false,
+        "ma8": 1508.0
+      },
+      "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
+      "_generated_at": "2026-12-25T06:03:02.442879+00:00"
     },
     {
       "ticker": "UNVR",
@@ -3912,58 +3690,52 @@
         "ma8": 1487.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:09:02.693529+00:00"
+      "_generated_at": "2026-12-25T06:03:12.036546+00:00"
     },
     {
-      "ticker": "CBDK",
-      "last_price": 2280.0,
-      "rsi": 33.3,
-      "macd_hist": 22.27,
-      "ma20": 2328.0,
-      "ma50": 2658.0,
-      "support": 2180.0,
-      "resistance": 2540.0,
+      "ticker": "BBRI",
+      "last_price": 2990.0,
+      "rsi": 43.1,
+      "macd_hist": -3.19,
+      "ma20": 3009.0,
+      "ma50": 2943.0,
+      "support": 2790.0,
+      "resistance": 3150.0,
       "buy_area": [
-        2169.0,
-        2352.0
+        2776.0,
+        3039.0
       ],
       "tp": [
-        2498.0,
-        2642.0,
-        2860.0
+        3347.0,
+        3585.0,
+        3942.0
       ],
-      "stop_loss": 2135.0,
+      "stop_loss": 2752.0,
       "rrr": 1.5,
       "confidence": 40,
       "trend_up": false,
       "sentiment": {
-        "label": "Positif",
-        "score": 0.2,
-        "headlines": [
-          "CBDK Siapkan Buyback Rp150 Miliar, Saham Anjlok 73,79% YTD - Emitennews.com",
-          "CBDK - Analisis Teknikal, Fundamental, & Target Harga - Ajaib",
-          "Saham Ambles 73,79%, Bangun Kosambi (CBDK) Siapkan Dana Rp 150 Miliar untuk Buyback - TradingView",
-          "Harga anjlok 72%, CBDK gelar buyback Rp150 miliar mulai 30 November - IDNFinancials",
-          "Rekomendasi Saham Tim Analis Bareksa Hari Ini: CBDK, SGER & ADMR, IHSG Berpeluang Menguat - Bareksa.com"
-        ]
+        "label": "Netral",
+        "score": 0,
+        "headlines": []
       },
       "volume_signal": {
-        "ratio": 0.62,
+        "ratio": 0.74,
         "signal": "Normal",
         "unusual": false
       },
       "liquidity": {
-        "avg_daily_value_idr": 2355774550.0,
-        "is_liquid": false
+        "avg_daily_value_idr": 579269477100.0,
+        "is_liquid": true
       },
       "weekly_trend": {
         "available": true,
         "trend_up": false,
         "macd_bullish": false,
-        "ma8": 2434.0
+        "ma8": 3010.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:00.746915+00:00"
+      "_generated_at": "2026-12-25T06:01:57.145877+00:00"
     },
     {
       "ticker": "CUAN",
@@ -3992,8 +3764,8 @@
         "score": 0.0,
         "headlines": [
           "Saham CUAN Anjlok 22,71% Sepekan ke Rp320, Proyek Pembangkit 680 MW Tetap Berjalan - Ajaib",
-          "Daftar 10 Saham Paling Cuan Sepekan, ECII dan TRUK Melonjak di Atas 50 Persen - IDX Channel",
-          "Cuan Saham Tak Instan, Ini Tips yang Perlu Dipahami Investor Pemula - investor.id",
+          "Pemerintah Siapkan Stimulus Rp 31,7 Triliun, Ini Saham yang Berpotensi Cuan pada 2027 - TradingView",
+          "Sederet Saham Menyuguhkan Manisnya Cuan hingga 59,41% - investor.id",
           "Cari Cuan Jelang Natal, Simak 5 Saham Pilihan Hari Ini - CNBC Indonesia",
           "Intip Daftar Saham Berpeluang Cuan Pekan Ini - CNN Indonesia"
         ]
@@ -4014,7 +3786,7 @@
         "ma8": 354.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:04.750051+00:00"
+      "_generated_at": "2026-12-25T06:02:10.910196+00:00"
     },
     {
       "ticker": "PWON",
@@ -4065,7 +3837,97 @@
         "ma8": 298.0
       },
       "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:08:48.741005+00:00"
+      "_generated_at": "2026-12-25T06:02:56.591158+00:00"
+    },
+    {
+      "ticker": "BBTN",
+      "last_price": 905.0,
+      "rsi": 24.3,
+      "macd_hist": -6.8,
+      "ma20": 966.0,
+      "ma50": 958.0,
+      "support": 890.0,
+      "resistance": 1080.0,
+      "buy_area": [
+        886.0,
+        976.0
+      ],
+      "tp": [
+        946.0,
+        972.0,
+        1080.0
+      ],
+      "stop_loss": 878.0,
+      "rrr": 1.52,
+      "confidence": 35,
+      "trend_up": false,
+      "sentiment": {
+        "label": "Netral",
+        "score": 0,
+        "headlines": []
+      },
+      "volume_signal": {
+        "ratio": 0.65,
+        "signal": "Normal",
+        "unusual": false
+      },
+      "liquidity": {
+        "avg_daily_value_idr": 10983136975.0,
+        "is_liquid": true
+      },
+      "weekly_trend": {
+        "available": true,
+        "trend_up": false,
+        "macd_bullish": false,
+        "ma8": 964.0
+      },
+      "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
+      "_generated_at": "2026-12-25T06:01:58.186614+00:00"
+    },
+    {
+      "ticker": "BSDE",
+      "last_price": 378.0,
+      "rsi": 17.9,
+      "macd_hist": -0.64,
+      "ma20": 411.0,
+      "ma50": 451.0,
+      "support": 372.0,
+      "resistance": 476.0,
+      "buy_area": [
+        370.0,
+        415.0
+      ],
+      "tp": [
+        394.0,
+        406.0,
+        476.0
+      ],
+      "stop_loss": 367.0,
+      "rrr": 1.45,
+      "confidence": 35,
+      "trend_up": false,
+      "sentiment": {
+        "label": "Netral",
+        "score": 0,
+        "headlines": []
+      },
+      "volume_signal": {
+        "ratio": 0.23,
+        "signal": "Normal",
+        "unusual": false
+      },
+      "liquidity": {
+        "avg_daily_value_idr": 6934199080.0,
+        "is_liquid": true
+      },
+      "weekly_trend": {
+        "available": true,
+        "trend_up": false,
+        "macd_bullish": false,
+        "ma8": 431.0
+      },
+      "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
+      "_generated_at": "2026-12-25T06:02:03.494497+00:00"
     },
     {
       "ticker": "ENRG",
@@ -4094,10 +3956,10 @@
         "score": 1.0,
         "headlines": [
           "Cara Beli Saham ENRG (Energi Mega Persada) di Ajaib - Ajaib",
-          "EMP (ENRG) Suntik Modal Energi Aceh Di Tengah Rencana Danantara Revitalisasi Arun - The Econopost",
-          "Jeblok, Dinamika Lego Ratusan Juta Saham Grup Bakrie - Lotus Andalan Sekuritas",
           "Saham ENRG Terkoreksi Usai Reli, Masih Layak Dikoleksi? - KONTAN",
-          "Ada yang Borong Jumbo Saham Migas Energi Mega Persada (ENRG) Grup Bakrie - Bisnis Indonesia Premium"
+          "Jeblok, Dinamika Lego Ratusan Juta Saham Grup Bakrie - Lotus Andalan Sekuritas",
+          "Ada yang Borong Jumbo Saham Migas Energi Mega Persada (ENRG) Grup Bakrie - Bisnis Indonesia Premium",
+          "Jeblok, Dinamika Lego Ratusan Juta Saham Grup Bakrie - Emitennews.com"
         ]
       },
       "volume_signal": {
@@ -4116,7 +3978,7 @@
         "ma8": 603.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:09.923588+00:00"
+      "_generated_at": "2026-12-25T06:02:16.203368+00:00"
     },
     {
       "ticker": "GOTO",
@@ -4144,10 +4006,10 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
-          "Daftar Saham LQ45 PER Terendah & Tertinggi (23 Desember 2026), GOTO Naik 4,17% - kontan.co.id",
           "Volume Transaksi Paling Banyak, Saham GOTO Mentas dari Harga Bottom - TradingView",
-          "IHSG Naik Tipis, Saham GOTO dan INKP Melejit - investor.id",
           "Dua perintis GOTO transfer saham hak suara multipel ke Andre Soelistyo - IDNFinancials",
+          "Daftar Saham LQ45 PER Terendah & Tertinggi (23 Desember 2026), GOTO Naik 4,17% - kontan.co.id",
+          "IHSG Naik Tipis, Saham GOTO dan INKP Melejit - investor.id",
           "Pendiri Gojek Kevin Aluwi Jual Seluruh Saham GOTO Miliknya, Ada Apa? - CNBC Indonesia"
         ]
       },
@@ -4167,7 +4029,7 @@
         "ma8": 26.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:15.564257+00:00"
+      "_generated_at": "2026-12-25T06:02:21.940353+00:00"
     },
     {
       "ticker": "INKP",
@@ -4195,11 +4057,11 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
-          "IHSG Naik Tipis, Saham GOTO dan INKP Melejit - investor.id",
           "Harga Pulp Tembus USD611 per Ton, Saham INKP Masih Dibayangi Risiko Konsesi Pemasok Kayu - Ajaib",
-          "Daftar Saham LQ45 PER Terendah & Tertinggi (23 Desember 2026), GOTO Naik 4,17% - kontan.co.id",
+          "IHSG Naik Tipis, Saham GOTO dan INKP Melejit - investor.id",
+          "Harga Pulp Naik dan Dibayangi Risiko Pencabutan Konsesi, Begini Prospek Saham INKP - kontan.co.id",
           "Rekomendasi Saham Hari Ini: ACES, BBTN, INKP & SSIA - Bareksa.com",
-          "Saham LQ45 PER Terendah 18 Desember 2026: INKP Memimpin, BBCA Melesat 6,70 Persen - Nahdlatul Wathan Online"
+          "IHSG Diperkirakan Melanjutkan Tren Koreksi, Cermati Saham DEWA, HMSP, INKP, dan MDKA - SWA.co.id"
         ]
       },
       "volume_signal": {
@@ -4218,7 +4080,109 @@
         "ma8": 6238.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:24.422056+00:00"
+      "_generated_at": "2026-12-25T06:02:30.956728+00:00"
+    },
+    {
+      "ticker": "MBMA",
+      "last_price": 384.0,
+      "rsi": 42.9,
+      "macd_hist": -1.26,
+      "ma20": 385.0,
+      "ma50": 353.0,
+      "support": 336.0,
+      "resistance": 418.0,
+      "buy_area": [
+        334.0,
+        389.0
+      ],
+      "tp": [
+        470.0,
+        526.0,
+        612.0
+      ],
+      "stop_loss": 327.0,
+      "rrr": 1.51,
+      "confidence": 35,
+      "trend_up": false,
+      "sentiment": {
+        "label": "Netral",
+        "score": 0.0,
+        "headlines": [
+          "Rekomendasi Saham Tim Analis Bareksa: MBMA, KIJA & HMSP - Bareksa.com",
+          "Prospek Saham Nikel 2027: ANTM, INCO, MBMA, MDKA Masuk Radar - Bisnis Indonesia Premium",
+          "Merdeka Battery (MBMA) Akhiri Buyback Saham Rp1,38 Triliun - IDX Channel",
+          "MBMA dan BKSDA Perkuat Perlindungan Anoa dan Konservasi Biodiversitas di Sulawesi Tenggara - SWA.co.id",
+          "Saham MBMA Turun 1,98% Usai RUPSLB, Simak Analisis Teknikalnya - TradingView"
+        ]
+      },
+      "volume_signal": {
+        "ratio": 0.43,
+        "signal": "Normal",
+        "unusual": false
+      },
+      "liquidity": {
+        "avg_daily_value_idr": 48294537320.0,
+        "is_liquid": true
+      },
+      "weekly_trend": {
+        "available": true,
+        "trend_up": true,
+        "macd_bullish": false,
+        "ma8": 362.0
+      },
+      "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
+      "_generated_at": "2026-12-25T06:02:43.807468+00:00"
+    },
+    {
+      "ticker": "MDKA",
+      "last_price": 1825.0,
+      "rsi": 22.8,
+      "macd_hist": -4.22,
+      "ma20": 1928.0,
+      "ma50": 1989.0,
+      "support": 1745.0,
+      "resistance": 2270.0,
+      "buy_area": [
+        1736.0,
+        1948.0
+      ],
+      "tp": [
+        1999.0,
+        2115.0,
+        2289.0
+      ],
+      "stop_loss": 1709.0,
+      "rrr": 1.5,
+      "confidence": 35,
+      "trend_up": false,
+      "sentiment": {
+        "label": "Netral",
+        "score": 0,
+        "headlines": [
+          "Prospek Saham Nikel 2027: ANTM, INCO, MBMA, MDKA Masuk Radar - Bisnis Indonesia Premium",
+          "Rekomendasi Saham Hari Ini: MDKA, INCO, dan BRMS - Ajaib",
+          "IHSG Diprediksi Terkoreksi ke Rentang 4.763-4.845, Ini Analisa Saham DEWA-MDKA - IDX Channel",
+          "Saham MDKA Rp3,9 Triliun Topang Likuiditas Pelunasan Utang PALM - Emitennews.com",
+          "Merdeka Copper Gold (MDKA) Andalkan Volume Produksi di Tengah Koreksi Harga Komoditas - kontan.co.id"
+        ]
+      },
+      "volume_signal": {
+        "ratio": 0.33,
+        "signal": "Normal",
+        "unusual": false
+      },
+      "liquidity": {
+        "avg_daily_value_idr": 55756948800.0,
+        "is_liquid": true
+      },
+      "weekly_trend": {
+        "available": true,
+        "trend_up": false,
+        "macd_bullish": false,
+        "ma8": 1919.0
+      },
+      "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
+      "_generated_at": "2026-12-25T06:02:45.018845+00:00"
     },
     {
       "ticker": "PGEO",
@@ -4246,11 +4210,11 @@
         "label": "Netral",
         "score": 0,
         "headlines": [
+          "Kapitalisasi Pasar PT Pertamina Geothermal Energy Tbk – IDX:PGEO - TradingView",
           "Rekomendasi Saham Hari Ini: BBTN, MBMA, MAPI & PGEO - Bareksa.com",
-          "Selat Hormuz Bergolak, Perhatikan Saham JSMR, PGEO, dan MAPI - Emitennews.com",
+          "BEI Usir Pertamina Geothermal Energi (PGEO) dari Indeks LQ45 - Emitennews.com",
           "PGEO Terbitkan 54,72 Juta Saham Baru dari Program MESOP - KONTAN",
-          "Saham BUMN dari PGEO-MTEL Atur Strategi Keluar dari HSC, Begini Prospeknya - Ajaib",
-          "Raup Cuan Selasa, 15 Desember 2026 dari Saham MINA, PGEO, dan ACES - investor.id"
+          "Saham BUMN dari PGEO-MTEL Atur Strategi Keluar dari HSC, Begini Prospeknya - Ajaib"
         ]
       },
       "volume_signal": {
@@ -4269,58 +4233,52 @@
         "ma8": 864.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:44.520331+00:00"
+      "_generated_at": "2026-12-25T06:02:52.097778+00:00"
     },
     {
-      "ticker": "SMGR",
-      "last_price": 1395.0,
-      "rsi": 25.9,
-      "macd_hist": -17.92,
-      "ma20": 1504.0,
-      "ma50": 1483.0,
-      "support": 1365.0,
-      "resistance": 1605.0,
+      "ticker": "CBDK",
+      "last_price": 2280.0,
+      "rsi": 33.3,
+      "macd_hist": 22.27,
+      "ma20": 2328.0,
+      "ma50": 2658.0,
+      "support": 2180.0,
+      "resistance": 2540.0,
       "buy_area": [
-        1358.0,
-        1519.0
+        2169.0,
+        2352.0
       ],
       "tp": [
-        1472.0,
-        1522.0,
-        1605.0
+        2498.0,
+        2642.0,
+        2860.0
       ],
-      "stop_loss": 1344.0,
-      "rrr": 1.51,
-      "confidence": 35,
+      "stop_loss": 2135.0,
+      "rrr": 1.5,
+      "confidence": 30,
       "trend_up": false,
       "sentiment": {
         "label": "Netral",
-        "score": 0.0,
-        "headlines": [
-          "Pasokan Batubara DMO Berpeluang Dongkrak Penjualan SMGR, Simak Rekomendasi Sahamnya - kontan.co.id",
-          "SMGR Jual Saham Anak Usaha Rp3,5 M, Koperasi & BUMDes Jadi Pembeli - CNBC Indonesia",
-          "Anak Usaha SMGR Lepas 52 Persen Saham SMOR ke 6 BUMDes dan KWSG - Infobanknews",
-          "Simak Rekomendasi Teknikal Saham SMGR, ITMG, dan MBMA untuk Perdagangan Jumat (18/12) - TradingView",
-          "Fokus Kinerja Jangka Panjang, SIG Kaji Opsi Buyback Saham SMGR - IDX Channel"
-        ]
+        "score": 0,
+        "headlines": []
       },
       "volume_signal": {
-        "ratio": 0.66,
+        "ratio": 0.62,
         "signal": "Normal",
         "unusual": false
       },
       "liquidity": {
-        "avg_daily_value_idr": 11066126800.0,
-        "is_liquid": true
+        "avg_daily_value_idr": 2355774550.0,
+        "is_liquid": false
       },
       "weekly_trend": {
         "available": true,
         "trend_up": false,
         "macd_bullish": false,
-        "ma8": 1508.0
+        "ma8": 2434.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:53.975834+00:00"
+      "_generated_at": "2026-12-25T06:02:06.731357+00:00"
     },
     {
       "ticker": "SMRA",
@@ -4346,13 +4304,13 @@
       "trend_up": false,
       "sentiment": {
         "label": "Positif",
-        "score": 1.0,
+        "score": 0.33,
         "headlines": [
           "Trafik Mal Diprediksi Naik 10%–15% Saat Nataru, Cek Saham PWON, LPKR, SMRA, dan PLIN - KONTAN",
-          "Borong 183,66 Juta Saham SMRA, Sulisman Graha Kini Kantongi 6,63% Kepemilikan - pasardana.id",
-          "Rekomendasi Saham Tim Analis Bareksa: INDF, SMRA & BBNI - Bareksa.com",
           "Mengukur Peluang dan Risiko Saham DOID hingga SMRA dengan Strategi Contrarian Investing - Ajaib",
-          "Trafik Mal Diprediksi Naik 10%–15% Saat Nataru, Cek Saham PWON, LPKR, SMRA, dan PLIN - TradingView"
+          "Rekomendasi Saham Tim Analis Bareksa: INDF, SMRA & BBNI - Bareksa.com",
+          "Trafik Mal Diprediksi Naik 10%–15% Saat Nataru, Cek Saham PWON, LPKR, SMRA, dan PLIN - TradingView",
+          "Sulisman Graha tambah 110 juta saham SMRA, kepemilikan jadi 5,52% - IDNFinancials"
         ]
       },
       "volume_signal": {
@@ -4371,7 +4329,7 @@
         "ma8": 265.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:55.053675+00:00"
+      "_generated_at": "2026-12-25T06:03:03.657801+00:00"
     },
     {
       "ticker": "BUKA",
@@ -4399,11 +4357,11 @@
         "label": "Negatif",
         "score": -1.0,
         "headlines": [
+          "BEI Buka Gembok Saham Waskita (WSKT) Setelah 3 Tahun Suspensi - Bisnis.com - Market",
           "Hari Ini Pasar Saham BEI Libur atau Buka? ​Cek Jadwal Libur Bursa Nataru 2026/2027 - kontan.co.id",
           "IPO WANG: Macbramindo Harum Abadi Buka Bookbuilding di Harga Rp350–Rp380 per Saham - Ajaib",
-          "Tokenisasi Buka Akses ke Saham Perusahaan AI Global Lewat Aset Kripto - Kompas.com",
-          "Andai Hari Ini Buka, Bagaimana Nasib IHSG? - Market - Bloomberg Technoz",
-          "BEI Buka Suspensi Saham Waskita Karya (WSKT) Setelah Disuspensi Lebih dari Tiga Tahun - Berita Moneter"
+          "KSEI Buka Data Investor Penunggak Pajak ke DJP, Saham Bisa Disita - SWA.co.id",
+          "Tokenisasi Buka Akses ke Saham Perusahaan AI Global Lewat Aset Kripto - Kompas.com"
         ]
       },
       "volume_signal": {
@@ -4422,7 +4380,7 @@
         "ma8": 105.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:58.498555+00:00"
+      "_generated_at": "2026-12-25T06:02:04.613952+00:00"
     },
     {
       "ticker": "DSNG",
@@ -4450,11 +4408,11 @@
         "label": "Positif",
         "score": 1.0,
         "headlines": [
-          "Rekomendasi Saham Hari Ini: AADI, DSNG, dan CUAN - Ajaib",
           "Babak Baru IEU-CEPA: Intip Prospek Saham Sawit AALI, LSIP & DSNG Cs - Bisnis Indonesia Premium",
+          "Rekomendasi Saham Hari Ini: AADI, DSNG, dan CUAN - Ajaib",
           "Di Tengah Sentimen B50 dan El Niño, Begini Prospek Saham TAPG, DSNG, AALI dan LSIP - TradingView",
           "Di Tengah Sentimen B50 dan El Niño, Begini Prospek Saham TAPG, DSNG, AALI dan LSIP - kontan.co.id",
-          "Rekomendasi Saham Tim Analis Bareksa Hari Ini: AADI, DSNG & CUAN, IHSG Berpotensi Terkoreksi - Bareksa.com"
+          "Rekomendasi Saham Tim Analis Bareksa 31 Juli 2026: DSNG, SMIL, INKP Saat IHSG Rebound - Bareksa.com"
         ]
       },
       "volume_signal": {
@@ -4473,7 +4431,7 @@
         "ma8": 1314.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:06.906474+00:00"
+      "_generated_at": "2026-12-25T06:02:13.159915+00:00"
     },
     {
       "ticker": "KPIG",
@@ -4503,8 +4461,8 @@
         "headlines": [
           "KPIG akui Hary Tanoe penerima manfaat akhir usai disanksi BEI - IDNFinancials",
           "Suspensi Perdagangan Saham BAJA, KING, dan KPIG Kembali Dibuka - Pasardana",
-          "BEI Suspensi AKKU, BAJA, FIRE, KING & KPIG akibat Data Free Float - Bareksa.com",
           "Bebas Suspensi, Free Float BAJA, KPIG, KING Susut 40,63 Miliar Saham - Emitennews.com",
+          "BEI Suspensi AKKU, BAJA, FIRE, KING & KPIG akibat Data Free Float - Bareksa.com",
           "BEI Buka Suspensi Saham BAJA, KING dan KPIG, Begini Pergerakannya - kontan.co.id"
         ]
       },
@@ -4524,7 +4482,7 @@
         "ma8": 28.0
       },
       "mtf_alignment": "Konflik (Turun harian, tapi mingguan uptrend)",
-      "_generated_at": "2026-12-24T06:08:33.478378+00:00"
+      "_generated_at": "2026-12-25T06:02:40.306540+00:00"
     },
     {
       "ticker": "PNLF",
@@ -4546,17 +4504,17 @@
       ],
       "stop_loss": 146.0,
       "rrr": 1.5,
-      "confidence": 10,
+      "confidence": 20,
       "trend_up": false,
       "sentiment": {
-        "label": "Netral",
-        "score": 0,
+        "label": "Positif",
+        "score": 1.0,
         "headlines": [
           "Rekomendasi Saham Hari Ini: BBCA, BREN, BRIS, & PNLF - Bareksa.com",
           "Rekomendasi Saham Tim Analis Bareksa Hari Ini: ISAT & PNLF, IHSG Berpotensi Konsolidasi - Bareksa.com",
           "BRI Danareksa: Rekomendasikan Buy Saham PANI, PNLF, dan RAJA, DSSA Masih Bearish - TradingView",
-          "Bedah Saham PNLF & Prospek Bisnis Kedepannya! - Ajaib",
-          "PNLF Terlihat Murah Tapi Belum Mengalir, Mesin Uang Ada di Bank Bukan Asuransi - KabarBursa.com"
+          "Fundamental & Rasio Saham PNLF - Pluang",
+          "Bedah Saham PNLF & Prospek Bisnis Kedepannya! - Ajaib"
         ]
       },
       "volume_signal": {
@@ -4575,7 +4533,7 @@
         "ma8": 161.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:08:45.525850+00:00"
+      "_generated_at": "2026-12-25T06:02:53.062330+00:00"
     },
     {
       "ticker": "BKSL",
@@ -4605,8 +4563,8 @@
         "headlines": [
           "Samuel Sekuritas Lepas 1,52 Miliar Saham BKSL, Kepemilikan Anjlok ke Bawah 5% - Pasardana",
           "Rekomendasi Saham Tim Analis Bareksa Hari Ini: BBTN, INET & BKSL - Bareksa.com",
-          "Samuel Sekuritas Kembali Lepas Saham BKSL, Kepemilikan Terkikis Jadi 5,31% - Pasardana",
           "Borong Lagi BKSL, Samuel Sekuritas Kini Kuasai 5,59% Saham Sentul City - YB Sekuritas",
+          "Samuel Sekuritas Kembali Lepas Saham BKSL, Kepemilikan Terkikis Jadi 5,31% - Pasardana",
           "Samuel Sekuritas Cairkan Repo BKSL 915 Juta Saham Harga Rp101 per Lembar - Lotus Andalan Sekuritas"
         ]
       },
@@ -4626,7 +4584,7 @@
         "ma8": 38.0
       },
       "mtf_alignment": "Selaras (Downtrend Harian + Mingguan)",
-      "_generated_at": "2026-12-24T06:07:53.101246+00:00"
+      "_generated_at": "2026-12-25T06:01:59.241241+00:00"
     }
   ],
   "errors": [],
