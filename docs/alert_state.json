@@ -1,27 +1,23 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "alerted": {
     "ACES": [],
-    "ADRO": [],
-    "ASII": [
+    "AMRT": [],
+    "BBRI": [],
+    "BMRI": [],
+    "SIDO": [
       "buy_zone"
     ],
-    "BMRI": [
+    "TLKM": [],
+    "RATU": [],
+    "GGRM": [
       "buy_zone"
     ],
-    "INCO": [
+    "JSMR": [
       "buy_zone"
     ],
-    "ITMG": [
+    "PWON": [
       "buy_zone"
-    ],
-    "JSMR": [],
-    "TLKM": [
-      "buy_zone"
-    ],
-    "TPIA": [
-      "buy_zone"
-    ],
-    "RATU": []
+    ]
   }
 }
