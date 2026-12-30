@@ -1,86 +1,6 @@
 {
   "records": [
     {
-      "ticker": "ENRG",
-      "date": "2026-10-01",
-      "confidence": 100,
-      "buy_price": 1435.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "UNTR",
-      "date": "2026-10-01",
-      "confidence": 100,
-      "buy_price": 26000.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "PTBA",
-      "date": "2026-10-01",
-      "confidence": 90,
-      "buy_price": 3070.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "UNVR",
-      "date": "2026-10-01",
-      "confidence": 80,
-      "buy_price": 1615.0,
-      "outcome": "SL Hit",
-      "exit_price": 1600.0
-    },
-    {
-      "ticker": "AMRT",
-      "date": "2026-10-01",
-      "confidence": 70,
-      "buy_price": 1310.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "BUKA",
-      "date": "2026-10-01",
-      "confidence": 70,
-      "buy_price": 107.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "AMMN",
-      "date": "2026-10-01",
-      "confidence": 60,
-      "buy_price": 4440.0,
-      "outcome": "SL Hit",
-      "exit_price": 4249.0
-    },
-    {
-      "ticker": "BBCA",
-      "date": "2026-10-01",
-      "confidence": 60,
-      "buy_price": 6075.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
-      "ticker": "BBRI",
-      "date": "2026-10-01",
-      "confidence": 60,
-      "buy_price": 3110.0,
-      "outcome": "SL Hit",
-      "exit_price": 3071.0
-    },
-    {
-      "ticker": "CMRY",
-      "date": "2026-10-01",
-      "confidence": 60,
-      "buy_price": 4350.0,
-      "outcome": "Open",
-      "exit_price": null
-    },
-    {
       "ticker": "UNTR",
       "date": "2026-10-02",
       "confidence": 100,
@@ -4799,8 +4719,88 @@
       "buy_price": 3940.0,
       "outcome": "Open",
       "exit_price": null
+    },
+    {
+      "ticker": "ACES",
+      "date": "2026-12-29",
+      "confidence": 100,
+      "buy_price": 376.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "AMRT",
+      "date": "2026-12-29",
+      "confidence": 100,
+      "buy_price": 1055.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "BBRI",
+      "date": "2026-12-29",
+      "confidence": 100,
+      "buy_price": 3040.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "BMRI",
+      "date": "2026-12-29",
+      "confidence": 100,
+      "buy_price": 3990.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "SIDO",
+      "date": "2026-12-29",
+      "confidence": 100,
+      "buy_price": 340.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "TLKM",
+      "date": "2026-12-29",
+      "confidence": 100,
+      "buy_price": 2180.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "RATU",
+      "date": "2026-12-29",
+      "confidence": 95,
+      "buy_price": 3830.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "GGRM",
+      "date": "2026-12-29",
+      "confidence": 90,
+      "buy_price": 17050.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "JSMR",
+      "date": "2026-12-29",
+      "confidence": 90,
+      "buy_price": 2740.0,
+      "outcome": "Open",
+      "exit_price": null
+    },
+    {
+      "ticker": "PWON",
+      "date": "2026-12-29",
+      "confidence": 90,
+      "buy_price": 314.0,
+      "outcome": "Open",
+      "exit_price": null
     }
   ],
-  "win_rate": 36.4,
-  "total_closed": 33
+  "win_rate": 40.0,
+  "total_closed": 30
 }
