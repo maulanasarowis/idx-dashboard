@@ -1,17 +1,15 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "alerted": {
+    "AMRT": [],
     "BBRI": [],
     "BMRI": [],
+    "EXCL": [],
     "MIKA": [],
     "SIDO": [],
     "TLKM": [],
     "ACES": [],
-    "RATU": [],
     "JSMR": [],
-    "PWON": [
-      "buy_zone"
-    ],
     "BBCA": []
   }
 }
